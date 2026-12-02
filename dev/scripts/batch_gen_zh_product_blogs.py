@@ -1509,8 +1509,10 @@ def main():
 
     # Verify
     print("\n=== Output file listing ===")
-    os.system(f"ls -la '{OUT_DIR}/zh-*' 2>/dev/null | wc -l")
-    os.system(f"ls -la '{OUT_DIR}/zh-*' 2>/dev/null")
+    zh_files = sorted(Path(OUT_DIR).glob("zh-*"))
+    print(len(zh_files))
+    for zf in zh_files:
+        print(f"  {zf.stat().st_size:>8d}  {zf}")
 
 
 if __name__ == "__main__":

@@ -14,8 +14,8 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 import zipfile
-import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -23,6 +23,8 @@ from typing import Any
 PROJECT = Path(
     str(Path(__file__).resolve().parents[2])
 )
+sys.path.insert(0, str(PROJECT / "dev" / "scripts" / "library"))
+from safe_xml import safe_fromstring  # noqa: E402
 DATAWORK_DIR = PROJECT / "insight-data" / "From Datawork"
 SNAPSHOT_DIR = PROJECT / "dev" / "Output" / "Data Ingestion" / "monthly-snapshots"
 
@@ -101,12 +103,12 @@ def _parse_cell_ref(ref: str) -> tuple[int, int]:
 
 
 def _read_xlsx_sheet(z: zipfile.ZipFile, sheet_path: str, max_row: int = 5000) -> list[dict]:
-    ss_root = ET.fromstring(z.read("xl/sharedStrings.xml"))
+    ss_root = safe_fromstring(z.read("xl/sharedStrings.xml"))
     strings = [
         "".join((t.text or "") for t in si.findall(".//m:t", NS))
         for si in ss_root.findall(".//m:si", NS)
     ]
-    root = ET.fromstring(z.read(sheet_path))
+    root = safe_fromstring(z.read(sheet_path))
     rows: dict[int, dict[int, str]] = {}
     for row in root.findall(".//m:sheetData/m:row", NS):
         ri = int(row.get("r")) - 1
@@ -139,8 +141,8 @@ def _read_xlsx_sheet(z: zipfile.ZipFile, sheet_path: str, max_row: int = 5000) -
 
 
 def _sheet_paths(z: zipfile.ZipFile) -> dict[str, str]:
-    wb = ET.fromstring(z.read("xl/workbook.xml"))
-    rels = ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))
+    wb = safe_fromstring(z.read("xl/workbook.xml"))
+    rels = safe_fromstring(z.read("xl/_rels/workbook.xml.rels"))
     rid_to_target = {}
     for rel in rels:
         rid_to_target[rel.get("Id")] = rel.get("Target")

@@ -8,7 +8,11 @@ GetQueryStats / GetPageStats 返回 QueryStats 记录，含 Date（**每周**快
 import json, sys
 from pathlib import Path
 import requests
-import xml.etree.ElementTree as ET
+for _p in Path(__file__).resolve().parents:
+    if (_p / 'dev' / 'scripts' / 'library').is_dir():
+        sys.path.insert(0, str(_p / 'dev' / 'scripts' / 'library'))
+        break
+from safe_xml import safe_fromstring
 from credential_paths import credential_file
 from trident_paths import DATA_INGESTION_DIR
 
@@ -27,7 +31,7 @@ def call(action, body_xml):
 
 
 def _query_records(xml_text):
-    root = ET.fromstring(xml_text)
+    root = safe_fromstring(xml_text)
     out = []
     for el in root.iter():
         if el.tag.split('}')[-1] == 'QueryStats':
@@ -101,7 +105,7 @@ if pg_monthly:
 print("🕷 Bing Crawl...")
 body = f'<GetCrawlStats xmlns="{NS}"><siteUrl>{SITE}</siteUrl></GetCrawlStats>'
 code, body = call('GetCrawlStats', body)
-root = ET.fromstring(body)
+root = safe_fromstring(body)
 crawl = {}
 daily = []
 for elem in root.iter(f'{{{NS}}}CrawlStats'):
@@ -121,7 +125,7 @@ print(f"  Latest: InIndex={latest.get('InIndex','?')}, CrawledPages={latest.get(
 print("📈 Bing Traffic (daily)...")
 body = f'<GetRankAndTrafficStats xmlns="{NS}"><siteUrl>{SITE}</siteUrl></GetRankAndTrafficStats>'
 code, body = call('GetRankAndTrafficStats', body)
-root = ET.fromstring(body)
+root = safe_fromstring(body)
 traffic_daily = []
 for elem in root.iter():
     if elem.tag.split('}')[-1] in ('TrafficStats', 'RankAndTrafficStats'):

@@ -20,7 +20,6 @@ import ssl
 import sys
 import urllib.request
 from pathlib import Path
-from xml.etree import ElementTree as ET
 
 import requests
 
@@ -28,6 +27,8 @@ import sys as _sys  # noqa: E402
 from pathlib import Path as _Path  # noqa: E402
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "library"))
 import env_guard  # noqa: E402  dev/prod separation (development: external writes become dry-run)
+import safe_http  # noqa: E402
+from safe_xml import safe_fromstring  # noqa: E402
 env_guard.install()
 
 
@@ -65,9 +66,9 @@ def load_key() -> str | None:
 
 def fetch_sitemap_urls(sitemap_url: str, limit: int) -> list[str]:
     req = urllib.request.Request(sitemap_url, headers={"User-Agent": "the brandIndexNow/1.0"})
-    with urllib.request.urlopen(req, timeout=20, context=ssl.create_default_context()) as response:
+    with safe_http.safe_urlopen(req, timeout=20, context=ssl.create_default_context()) as response:
         body = response.read()
-    root = ET.fromstring(body)
+    root = safe_fromstring(body)
     urls = []
     for elem in root.iter():
         if elem.tag.endswith("loc") and elem.text:
@@ -116,7 +117,7 @@ def key_file_status(key: str | None) -> dict:
     url = f"{BASE_URL}/{key}.txt"
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "the brandIndexNow/1.0"})
-        with urllib.request.urlopen(req, timeout=15, context=ssl.create_default_context()) as response:
+        with safe_http.safe_urlopen(req, timeout=15, context=ssl.create_default_context()) as response:
             body = response.read(200).decode("utf-8", errors="replace").strip()
             return {
                 "url": url,
