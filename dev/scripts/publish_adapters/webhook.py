@@ -5,6 +5,7 @@ import sys as _sys  # noqa: E402
 from pathlib import Path as _Path  # noqa: E402
 _sys.path.insert(0, str(_Path(__file__).resolve().parents[1] / "library"))
 import env_guard  # noqa: E402  dev/prod separation (development: external writes become dry-run)
+import safe_http  # noqa: E402  SSRF-safe outbound HTTP
 env_guard.install()
 
 def publish(item, cfg):
@@ -16,7 +17,7 @@ def publish(item, cfg):
     req = urllib.request.Request(url, data=json.dumps(item, ensure_ascii=False).encode(),
                                  headers={"Content-Type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        with safe_http.safe_urlopen(req, timeout=60, allow_redirects=False) as resp:
             data = json.loads(resp.read())
         return {"ok": True, "url": data.get("url", ""), "cms_id": data.get("id", "")}
     except Exception as e:

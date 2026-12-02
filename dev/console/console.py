@@ -36,6 +36,7 @@ PROJECT = Path(__file__).resolve().parents[2]
 CONSOLE_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(PROJECT / "dev" / "scripts" / "library"))
 import env_guard  # noqa: E402  dev/prod separation: development never writes production systems
+import safe_http  # noqa: E402  SSRF-safe outbound HTTP wrapper
 import site_profile  # noqa: E402  active site/brand values come from ops/site.json or env, never from code
 env_guard.install()
 # RUN_DIR 可被 MFLOW_RUN_DIR 覆盖——单测/预演必须指向临时目录，
@@ -301,7 +302,7 @@ def llm_chat(messages, profile="default", max_tokens=4000, timeout=180, project=
                                         "Authorization": "Bearer " + key})
     t0 = time.time()
     try:
-        with urllib.request.urlopen(r, timeout=timeout) as resp:
+        with safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False) as resp:
             data = json.loads(resp.read())
     except Exception as e:
         code = getattr(e, "code", None)
@@ -374,7 +375,7 @@ def llm_chat_full(messages, profile="default", max_tokens=4000, timeout=180, pro
                                headers={"Content-Type": "application/json",
                                         "Authorization": "Bearer " + key})
     t0 = time.time()
-    with urllib.request.urlopen(r, timeout=timeout) as resp:
+    with safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False) as resp:
         data = json.loads(resp.read())
     content = data["choices"][0]["message"]["content"]
     rec = {"ts": datetime.now().isoformat(timespec="seconds"), "profile": profile, "model": model,
@@ -412,7 +413,7 @@ def notify_send(title, text, timeout=6):
         req = urllib.request.Request(cfg["feishu_webhook"],
                                      data=json.dumps({"msg_type": "text", "content": {"text": f"{title}\n{text}"}}).encode(),
                                      headers={"Content-Type": "application/json"})
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with safe_http.safe_urlopen(req, timeout=timeout, allow_redirects=False) as resp:
             resp.read()
         return True
     except Exception as e:
@@ -1976,7 +1977,7 @@ def _webhook_deliver(url, body, secret="", headers=None):
     if secret:
         hdr["X-MFlow-Signature"] = "sha256=" + hmac.new(secret.encode(), data, hashlib.sha256).hexdigest()
     req = urllib.request.Request(url, data=data, headers=hdr)
-    with urllib.request.urlopen(req, timeout=15) as r:
+    with safe_http.safe_urlopen(req, timeout=15, allow_redirects=False) as r:
         return r.status
 
 
@@ -2061,7 +2062,7 @@ def emit_to_insightflow(event, data, epoch=None, sync=False):
                 req = urllib.request.Request(url, data=raw, method="POST", headers={
                     "Content-Type": "application/json", "X-IF-Signature": sig,
                     "X-IF-Timestamp": str(int(time.time()))})
-                with urllib.request.urlopen(req, timeout=5) as r:
+                with safe_http.safe_urlopen(req, timeout=5, allow_loopback=True, allow_redirects=False) as r:
                     code = getattr(r, "status", None) or r.getcode()
                     if 200 <= int(code) < 300:
                         _log(f"HTTP {code} {env['event_id']}")
@@ -4380,8 +4381,8 @@ def _sanity_req(path, payload, timeout=60):
     req = urllib.request.Request(url, data=json.dumps(payload).encode(),
                                  headers={"Authorization": f"Bearer {cfg['token']}",
                                           "Content-Type": "application/json"})
-    import urllib.request as _u
-    with _u.urlopen(req, timeout=timeout) as r:
+    with safe_http.safe_urlopen(req, timeout=timeout, allowed_schemes=("https",),
+                                allowed_hosts=(".api.sanity.io",), allow_redirects=False) as r:
         out = json.loads(r.read())
     if skipped and isinstance(out, dict):
         out["skipped"] = env_guard.SKIPPED
@@ -5397,7 +5398,7 @@ def remote_embed(texts):
         req = json.dumps({"model": c["model"], "input": texts}).encode()
         r = urllib.request.Request(c["base"] + "/embeddings", data=req,
                                    headers={"Content-Type": "application/json", "Authorization": "Bearer " + c["key"]})
-        with urllib.request.urlopen(r, timeout=60) as resp:
+        with safe_http.safe_urlopen(r, timeout=60, allow_redirects=False) as resp:
             d = json.loads(resp.read())
         return [x["embedding"] for x in d.get("data", [])]
     except Exception as e:
@@ -7594,13 +7595,15 @@ def agent_tool(name, args, proj=None):
             return {"top_pages": top}
 
         if name == "check_url":
-            url = str(args.get("url", "") or "")
-            if not url.startswith("http"):
-                return {"_error": "url 无效"}
+            url = str(args.get("url", "") or "").strip()
+            try:
+                safe_http.validate_url(url)
+            except safe_http.SSRFBlockedError as e:
+                return {"_error": f"url 被安全策略拦截: {e}"}
             import urllib.request as _u
             req = _u.Request(url, headers={"User-Agent": "MFlow/1.2"})
             try:
-                with _u.urlopen(req, timeout=20) as r:
+                with safe_http.safe_urlopen(req, timeout=20, max_redirects=3) as r:
                     body = r.read(4000).decode(errors="ignore")
                     return {"status": r.status, "ok": r.status == 200,
                             "title_present": ("<title" in body.lower()), "bytes": len(body)}
@@ -11095,14 +11098,16 @@ def pay_expire_sweep():
 
 def pay_verify_trc20(order):
     """USDT-TRC20 链上核验（TronGrid 公开端点，不需 Key）：金额+收款地址+时间窗匹配。"""
-    addr = pay_cfg()["usdt_trc20"]
+    addr = str(pay_cfg()["usdt_trc20"] or "").strip()
     if not addr:
         return False, "未配置 USDT-TRC20 收款地址"
-    import urllib.request
+    if not re.fullmatch(r"[A-Za-z0-9]{20,64}", addr):
+        return False, "USDT-TRC20 收款地址格式无效"
     url = (f"https://api.trongrid.io/v1/accounts/{addr}/transactions/trc20"
            f"?only_to=true&limit=50")
     try:
-        with urllib.request.urlopen(url, timeout=15) as r:
+        with safe_http.safe_urlopen(url, timeout=15, allowed_schemes=("https",),
+                                    allowed_hosts=("api.trongrid.io",), allow_redirects=False) as r:
             data = json.loads(r.read())
     except Exception as e:
         return False, f"链上查询失败：{str(e)[:80]}"
@@ -12421,7 +12426,7 @@ class Handler(BaseHTTPRequestHandler):
                         for _u in _tries:
                             try:
                                 _rq = urllib.request.Request(_u, headers={"User-Agent": "Mozilla/5.0 (MFlow verify)"})
-                                with urllib.request.urlopen(_rq, timeout=8) as _rp:
+                                with safe_http.safe_urlopen(_rq, timeout=8, max_redirects=3) as _rp:
                                     if _rp.status == 200:
                                         _live = _u
                                         break

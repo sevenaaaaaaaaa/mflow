@@ -1,12 +1,15 @@
 package main
 
 import (
+	"context"
 	"encoding/json"
+	"errors"
 	"log"
 	"net/http"
 	"os"
 	"os/exec"
 	"path/filepath"
+	"regexp"
 	"strings"
 	"sync"
 	"time"
@@ -247,27 +250,73 @@ func routerProfilesHandler(w http.ResponseWriter, r *http.Request) {
 	})
 }
 
+const workspaceRoot = "/workspace"
+
+var validHookID = regexp.MustCompile(`^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$`)
+
+func sanitizeWorkspaceFile(raw string) (string, error) {
+	s := strings.TrimSpace(raw)
+	if s == "" {
+		return "", errors.New("file required")
+	}
+	if strings.ContainsAny(s, "\x00\r\n") {
+		return "", errors.New("invalid characters in file path")
+	}
+	if strings.HasPrefix(s, "-") {
+		return "", errors.New("file path must not start with '-'")
+	}
+	var clean string
+	if filepath.IsAbs(s) {
+		clean = filepath.Clean(s)
+	} else {
+		clean = filepath.Clean(filepath.Join(workspaceRoot, s))
+	}
+	if !strings.HasPrefix(clean, workspaceRoot+"/") {
+		return "", errors.New("file must stay within /workspace")
+	}
+	return clean, nil
+}
+
 func hooksRunHandler(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPost {
+		http.Error(w, `{"error":"method not allowed"}`, http.StatusMethodNotAllowed)
+		return
+	}
 	hookType := strings.TrimPrefix(r.URL.Path, "/api/hooks/")
 	var req struct {
 		File string `json:"file"`
 		ID   string `json:"id"`
 	}
-	json.NewDecoder(r.Body).Decode(&req)
+	if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
+		http.Error(w, `{"error":"invalid json"}`, http.StatusBadRequest)
+		return
+	}
 
-	hookDir := "/workspace/hooks"
+	safeFile, err := sanitizeWorkspaceFile(req.File)
+	if err != nil {
+		http.Error(w, `{"error":"`+err.Error()+`"}`, http.StatusBadRequest)
+		return
+	}
+
+	ctx, cancel := context.WithTimeout(r.Context(), 60*time.Second)
+	defer cancel()
+
 	var cmd *exec.Cmd
 	switch hookType {
 	case "pre-write":
-		cmd = exec.Command("bash", filepath.Join(hookDir, "pre-write-check.sh"), "--file", req.File)
+		cmd = exec.CommandContext(ctx, "bash", "/workspace/hooks/pre-write-check.sh", "--file", safeFile)
 	case "post-write":
-		cmd = exec.Command("bash", filepath.Join(hookDir, "post-write-check.sh"), "--file", req.File, "--type", "blog", "--lang", "en", "--target-words", "7500")
+		cmd = exec.CommandContext(ctx, "bash", "/workspace/hooks/post-write-check.sh", "--file", safeFile, "--type", "blog", "--lang", "en", "--target-words", "7500")
 	case "pre-import":
-		cmd = exec.Command("bash", filepath.Join(hookDir, "pre-import-check.sh"), "--id", req.ID, "--state-path", "/workspace/scripts/pipeline-state.json", "--artifact", req.File)
+		if !validHookID.MatchString(req.ID) {
+			http.Error(w, `{"error":"invalid id"}`, http.StatusBadRequest)
+			return
+		}
+		cmd = exec.CommandContext(ctx, "bash", "/workspace/hooks/pre-import-check.sh", "--id", req.ID, "--state-path", "/workspace/scripts/pipeline-state.json", "--artifact", safeFile)
 	case "post-generation":
-		cmd = exec.Command("bash", filepath.Join(hookDir, "post-generation-check.sh"), "--file", req.File, "--type", "blog", "--target-words", "7500")
+		cmd = exec.CommandContext(ctx, "bash", "/workspace/hooks/post-generation-check.sh", "--file", safeFile, "--type", "blog", "--target-words", "7500")
 	default:
-		http.Error(w, `{"error":"unknown hook type"}`, 400)
+		http.Error(w, `{"error":"unknown hook type"}`, http.StatusBadRequest)
 		return
 	}
 
@@ -282,36 +331,21 @@ func hooksRunHandler(w http.ResponseWriter, r *http.Request) {
 	}
 
 	writeJSON(w, map[string]interface{}{
-		"hook":       hookType,
-		"exit_code":  exitCode,
-		"status":     map[int]string{0: "PASS", 1: "BLOCK", 2: "ERROR"}[exitCode],
-		"output":     string(out),
+		"hook":      hookType,
+		"exit_code": exitCode,
+		"status":    map[int]string{0: "PASS", 1: "BLOCK", 2: "ERROR"}[exitCode],
+		"output":    string(out),
 	})
 }
 
 func execHandler(w http.ResponseWriter, r *http.Request) {
-	var req struct {
-		Cmd string `json:"cmd"`
-	}
-	json.NewDecoder(r.Body).Decode(&req)
-	if req.Cmd == "" {
-		http.Error(w, `{"error":"cmd required"}`, 400)
+	if r.Method != http.MethodPost {
+		http.Error(w, `{"error":"method not allowed"}`, http.StatusMethodNotAllowed)
 		return
 	}
-	cmd := exec.Command("bash", "-c", req.Cmd)
-	out, err := cmd.CombinedOutput()
-	exitCode := 0
-	if err != nil {
-		if exitErr, ok := err.(*exec.ExitError); ok {
-			exitCode = exitErr.ExitCode()
-		} else {
-			exitCode = 1
-		}
-	}
-	writeJSON(w, map[string]interface{}{
-		"exit_code": exitCode,
-		"output":    string(out),
-	})
+	w.Header().Set("Content-Type", "application/json; charset=utf-8")
+	w.WriteHeader(http.StatusForbidden)
+	_, _ = w.Write([]byte(`{"error":"arbitrary shell execution disabled for security"}`))
 }
 
 // ============================================================
