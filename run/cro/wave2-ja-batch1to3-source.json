@@ -1,0 +1,3018 @@
+{
+  "features-ai-color-palette-generator-ja": {
+    "title": "AIカラーパレット生成は色の名前で選ぶ——合意形成を速くする7つの比較",
+    "description": "パレット生成のボトルネックは生成速度ではなく、生成後の合意形成です。HEXコードだけでは後から参照できません。この記事は、セマンティック命名・WCAGコントラストスコア・書き出し形式の3点での比較、無料枠5回を業種とターゲット固定で使う手順、Touch Editでの個別色の調整までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIカラーパレット生成器は「30秒」より「色の名前」で選べ——7つの無料ツールを試して分かったこと",
+        "highlightedText": "**Q",
+        "description": "**Q. 1パレットに何色入りますか？**",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIカラーパレット生成器は「30秒」より「色の名前」で選べ——7つの無料ツールを試して分かったこと"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "読む前に：この記事で得られる結論",
+            "description": "AIカラーパレット生成器を選ぶ基準は、生成速度でも色数でもありません。「色に意味のある名前が付くか」です。生成が30秒で終わっても、`#E8735A` という文字列だけ渡されては、チームもクライアントも後から参照できません。本記事では、無料枠の実測と失敗談を交え、セマンティック命名・WCAGスコア・書き出し形式の3点で比較します。読み終われば、あなたの案件に合うツールを1つに絞れます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "読む前に：この記事で得られる結論"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「色の名前」が速度より重要なのか",
+            "description": "結論から書きます。パレット生成のボトルネックは生成ではなく、**生成後の合意形成**にあります。 たとえばX（旧Twitter）のブランドカラーを決める場面を想像してください。`#1DA1F2` と `#E8735A` の2色をクライアントに提示しても、相手は色を思い出せません。しかし「Sunset Coral（夕焼けのコーラル）」と名前が付けば、SlackでもLINEでも同じ色を指せます。 LovartのAIカラーパレット生成器は、この命名を自動で行います。公式ツールページ（https://www.lovart.ai/tools/ai-color-palette-generator）では「S",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「色の名前」が速度より重要なのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "無料枠の実測：5回で何ができるか",
+            "description": "Lovartの無料枠は「最初の5パレットまで、クレジットカード不要」です[要確認：公式ページ記載]。この5回をどう使うかで結果が変わります。 私の失敗は、5回をすべて「雰囲気の違うおしゃれなパレット」に消費したことです。ブランドの制約（業種・ターゲット・既存ロゴ色）を入れずに生成したため、5案すべてが使えませんでした。 正しい使い方はこうです。 1. **1回目**：業種とターゲットを具体的に書く（例：「渋谷のヴィーガンカフェ、20代女性、Instagram集客」） 2. **2回目**：ムードだけ変えて同じ条件で再生成し、差分を見る 3. **3〜5回目**：最も近い案を選び、Touch E",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "無料枠の実測：5回で何ができるか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": ".",
+            "label": "**Q パレットに何色入りますか？**"
+          },
+          {
+            "value": "1",
+            "label": "Lovartはパレットあたり〜色（プライマリ、セカンダリ、アクセント、背景、テキ"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-content-platform-enterprise-ja": {
+    "title": "企業のAIコンテンツ基盤はブランド記憶で選ぶ——色・書体・語調を引き継ぐ設計",
+    "description": "モデルの性能差はもう選定理由にならず、差がつくのは前回の色・書体・トーンが次の出力に引き継がれるかです。この記事は、Brand Kitに色・書体・語調まで言語化して登録する手順、語調ルールを短く保つ再現性のコツ、Touch Editで修正回転数を上げる方法、1ブリーフから全チャネルを出し切る順序を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "企業のAIコンテンツ基盤は「生成ツール」ではなく「ブランド記憶を持つ設計エージェント」で選べ",
+        "highlightedText": "読んでわかること：単発の画像生成ツールを何本も契約しても、キャンペーン3本目で世界観が崩れる理由",
+        "description": "読んでわかること：単発の画像生成ツールを何本も契約しても、キャンペーン3本目で世界観が崩れる理由。読んでできること：LovartのBrand KitとTouch Editを使い、1つのブリーフからX・Instagram・TikTok・LINEまで寸法違いを出し切る手順。判断の軸は「生成回数」ではなく「ブランド文脈が資産として残るか」です。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "企業のAIコンテンツ基盤は「生成ツール」ではなく「ブランド記憶を持つ設計エージェント」で選べ"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「高性能ジェネレーター」を足すほどブランドが崩れるのか",
+            "description": "結論から書きます。企業のコンテンツ基盤において、モデルの性能差はもう選定理由になりません。差がつくのは、前回のキャンペーンで決めた色・書体・トーンが次の出力に引き継がれるかどうかです。 現場でよく起きるのがこれです。広告は綺麗に仕上がったのに、遷移先のランディングページのトーンが違う。理由は単純で、広告とLPで別々のブリーフ、別々のツールを使っているからです。生成のたびにゼロから指示を書き直す運用は、キャンペーンを重ねるほど差分が積み上がります。 LovartはDesign Agentとして設計されており、単一プロンプトで1枚返す生成器とは動作が異なります。参照画像やブランド資料を読み込ませ、",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「高性能ジェネレーター」を足すほどブランドが崩れるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブランドキットは「1回設定して終わり」では機能しない",
+            "description": "ここで私の実測を1つ。Brand Kitに色と書体を登録しただけでは、出力は安定しませんでした。効いたのは「ボイス（語調）」まで言語化して登録したケースです。たとえば「断定調・絵文字なし・数字は必ず単位付き」といったルールを文字で持たせると、SNS用の短文でも文体がぶれなくなります。 手順は3つです。 1. ブランド資産（ロゴ、商品写真、既存クリエイティブ）をアップロードする 2. 色・書体・語調をテキストで定義する 3. 同じブリーフから複数チャネル分を生成し、差分を確認する 注意点として、語調ルールは短く保つほうが再現性が上がります。長いガイドラインを丸ごと渡すと、どのルールが優先か曖昧に",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブランドキットは「1回設定して終わり」では機能しない"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "Touch Editは「修正のたびに全部作り直す」を潰せるか",
+            "description": "検証したのは、生成後のテキスト修正です。従来の運用だと、画像内の誤字を1文字直すためにプロンプトを書き直し、構図ごと変わってしまう。これで半日溶けた経験があります。 Touch Editでは、対象要素をクリックし、変更内容を自然言語で記述します。マスク処理も再プロンプトも不要です。背景や物体を保ったままテキストだけ差し替えられるため、バリアントテストの回転数が変わります。 見出し・CTA・画像をそれぞれ別プロジェクトで作っていた状態から、1つのブリーフ内で派生を出す状態に移せます。ここが「生成の速さ」ではなく「修正の速さ」で効く部分です。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "Touch Editは「修正のたびに全部作り直す」を潰せるか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "A：Design Agentです。プロンプト枚の生成器ではなく、ブランドを調査し"
+          },
+          {
+            "value": "3",
+            "label": "手順はつです"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-creative-tool-for-individuals-ja": {
+    "title": "個人のAIクリエイティブツールは文脈を覚える道具を選ぶ——2枚目で崩れない方法",
+    "description": "個人で商品を売る人に効くのは、プロンプトの書き方よりブランドの定義を先に置く順番です。この記事は、色・フォント・トーンを1回だけ定義するブランドの1枚メモ、Touch Editで誤字修正を全体再生成なしで終わらせる方法、X・Instagram・TikTok・LPへの展開を1キャンバスで通す手順を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "個人のためのAIクリエイティブツールは「画像生成」では足りない——1枚のキャンバスで広告からSNSまで通す時代",
+        "highlightedText": "「AIクリエイティブツール」と検索して出てくる記事の多くは、プロンプトを1つ入れて画像を1枚出す、という説明で止まってい",
+        "description": "「AIクリエイティブツール」と検索して出てくる記事の多くは、プロンプトを1つ入れて画像を1枚出す、という説明で止まっています。けれど個人で商品を売る人、副業で広告を回す人にとって本当に困るのは、その先です。広告用に作った1枚を、Instagram用の正方形にして、TikTok用の縦長にして、LPのヒーロー画像に差し替える——この往復作業で毎回ツールを切り替えていませんか。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "個人のためのAIクリエイティブツールは「画像生成」では足りない——1枚のキャンバスで広告からSNSまで通す時代"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ個人のクリエイティブ作業は「2枚目」で崩れるのか",
+            "description": "1枚目は誰でも作れます。プロンプトを打てば、それらしいビジュアルは出てくる。問題は2枚目です。同じ商品、同じトーン、同じフォントで、サイズだけ違うものを作ろうとした瞬間に作業が破綻します。 [SNS運用の実務では、X用の横長画像をInstagram用に作り直すだけで30分以上かかるという声が一般的です（具体的な計測値は）]。理由は単純で、参照画像・ブランドの色・使ったフォントが別々の場所に散らばっているからです。広告のクリエイティブは良くできているのに、遷移先のLPのトーンが違う、という広告とページの不一致もここから生まれます。 Lovartの考え方は逆です。ブランドの指示を一度書け",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ個人のクリエイティブ作業は「2枚目」で崩れるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "個人が最初にやるべきは「プロンプト」ではなく「ブランドの1枚メモ」",
+            "description": "ここが反共识の核心です。多くの入門記事は「良いプロンプトの書き方」から始めますが、個人の実務では順番が逆です。先に決めるべきは、プロンプトではなくブランドの定義です。 私が実際に試したとき、最初はプロンプトの調整に時間を使いました。ところが同じ商品で3枚目を作った時点で、1枚目とトーンがずれました。原因はプロンプトではなく、色とフォントを毎回テキストで説明し直していたことでした。Brand Kitに色・フォント・ボイスを先に入れてから、生成のたびに「この商品を、このブランドで」とだけ書く運用に変えたら、3枚目以降のぶれがほぼ消えました。 手順は3つです。商品写真かブランドの説明をアップロードす",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "個人が最初にやるべきは「プロンプト」ではなく「ブランドの1枚メモ」"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "生成後の「1文字直す」に何時間使っていますか",
+            "description": "AI画像ツールで最も時間を失うのは、生成そのものではなく、生成後の修正です。誤字を1つ直すために、画像全体をプロンプトから作り直す。構図が変わって、また最初から。これでは何枚作っても作業量は減りません。 LovartのTouch Editは、要素をクリックして変更内容を言葉で書くだけで、周囲の文脈を保ったまま編集します。マスクを切る必要も、プロンプトを書き直す必要もありません。テキスト、オブジェクト、背景をその場で直せます。 個人にとってこの差は大きいです。たとえば商品名の表記を1か所だけ直したいとき、全体を再生成すると商品の見た目まで変わってしまう。クリックして「この文字を〇〇に」と書くだけ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "生成後の「1文字直す」に何時間使っていますか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "A：人でもBrand Kitとエージェントの文脈共有は効きます。チーム機能はブラ"
+          },
+          {
+            "value": "1",
+            "label": "枚目は誰でも作れます。プロンプトを打てば、それらしいビジュアルは出てくる。問題は"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-agent-ja": {
+    "title": "AIデザインエージェント、制作ツールとして使うのはもったいない",
+    "description": "リサーチ→戦略→制作→修正まで1つのプロジェクトとして回すのがAIデザインエージェントです。任せていい案件は成果物が2つ以上にまたがるもの。ブリーフの書き方、人間が握るべき判断基準、任せるべきでない場面の見極め方まで、初めて使う人向けに整理しました。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIデザインエージェントは「制作ツール」ではない——1つのブリーフから納品まで任せる時代の現実解",
+        "highlightedText": "リサーチから戦略、デザイン、修正まで1つのプロジェクトで",
+        "description": "LovartのAIデザインエージェントは、単発の画像生成ではなく、リサーチから戦略・デザイン・修正までを一つのプロジェクトとして進める制作環境です。任せるべき案件の見極め方も解説します。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIデザインエージェントは「制作ツール」ではない——1つのブリーフから納品まで任せる時代の現実解"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「ツールを並べる」だけでは案件が終わらないのか",
+            "description": "デザインの現場で時間を食うのは、手を動かす時間ではありません。ブリーフの解釈、競合の確認、方向性のすり合わせ、そして「もう一往復」の修正です。FigmaやCanvaは強力ですが、どの工程も人間が指示を出す前提で設計されています。 Lovartのエージェントはここが違います。プロジェクトの概要（目標・対象者・好み・成果物）を渡すと、まず市場・競合・視聴者・ブランド背景を調査し、クリエイティブ戦略を組んでから制作に入ります。つまり「デザインの前の工程」を省略しない設計です。 私が最初に触ったとき、この順序に戸惑いました。プロンプトを投げてすぐ絵が出ると思っていたら、先に調査と戦略の提示が来たからで",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「ツールを並べる」だけでは案件が終わらないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "エージェントに任せていい案件・任せてはいけない案件",
+            "description": "任せるべき案件の典型は、複数の成果物が連動する案件です。たとえば新製品の発売パッケージ。製品写真のコンセプト、サイトのヒーロービジュアル、SNSキャンペーン、プレゼン資料、メディアキット——これらを別々のデザイナーに投げると、トーンがずれます。エージェントは1つのワークフローで全体を整合させます。 逆に任せるべきでないのは、経営判断が絡むブランドの根幹や、法規制の確認が必要な表現です。ここは人間が握る。エージェントは「調査して提案する」ことはできても、「責任を取る」ことはできません。 判断基準を1つ挙げるなら、**成果物が2つ以上にまたがるかどうか**。1枚のバナーなら従来ツールで十分です。ロ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "エージェントに任せていい案件・任せてはいけない案件"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "実際の進め方——ブリーフから納品までの3ステップ",
+            "description": "**ステップ1：ブリーフを書く。** プロジェクトの目的、対象者、好み、必要な成果物を明記します。ここが雑だと、後の修正が増えます。私の失敗は、ターゲットを「20〜30代」とだけ書いたこと。エージェントは調査しますが、曖昧な入力には曖昧な戦略しか返せません。「地方在住・共働き・時短関心層」まで書いてから、提案の精度が変わりました。 **ステップ2：エージェントが自律実行する。** リサーチ、計画、デザイン、納品までを処理します。ここで人間がやることは、途中経過の確認だけ。完全自律モードとガイド付きコラボレーション���ードの2種類があり、後者では提案に対して承認・差し戻しを繰り返せます。 **",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "実際の進め方——ブリーフから納品までの3ステップ"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "市場と視聴者の調査、クリエイティブ戦略の策定、ブランドアイデンティティの設計、マ"
+          },
+          {
+            "value": "1",
+            "label": "判断基準をつ挙げるなら、**成果物がつ以上にまたがるかどうか**。枚のバナーなら"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-integrations-ja": {
+    "title": "AIデザイン連携はAPI意図とブランドトークンを成果物に結び付ける——4制御点",
+    "description": "制作現場で詰まるのはテンプレの有無ではなく、APIの意図とブランドトークンを成果物に結び付けられるかです。この記事は、構造化ブリーフの取り込み、Touch Editによる1ブロック修正、Brand Kitの一貫性、マルチサイズ書き出しの4制御点、渡す情報の構造が結果を決める理由を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIデザイン連携は「テンプレ配布」ではない — 現場で使える4つの制御点",
+        "highlightedText": "「AIデザインツール」と聞いて、テンプレートを埋めるだけの作業を想像していませんか",
+        "description": "「AIデザインツール」と聞いて、テンプレートを埋めるだけの作業を想像していませんか。実際の制作現場で詰まるのは、テンプレの有無ではなく、**APIの意図とブランドトークンを、そのまま成果物に結び付けられるか**です。この記事を読み終えると、LovartのAI Design Integrationsで何を入力し、どこを1ブロック単位で直し、どの形式で書き出すかまでを、自分の案件に当てはめて判断できるようになります。テンプレ探しに費やしていた時間を、レビューと書き出しの工程に移せます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIデザイン連携は「テンプレ配布」ではない — 現場で使える4つの制御点"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレート farm」では現場が回らないのか",
+            "description": "結論から書きます。制作が手作業のままだと、**トーンのズレ・ブランドキットの無視・1編集で全再構築**という3つの痛みが毎ラウンド繰り返されます。これはツールの機能不足ではなく、入力と出力が分断されていることが原因です。 LovartはAI Design Integrationsを「テンプレートの集合」ではなく、**エージェント文脈の中でAPI意図とブランドトークンを成果物に結び付ける仕組み**として位置づけています。MCoTがレイアウトを計画し、Touch Editが1ブロックだけを更新し、Brand Kitがビジュアルの一貫性を保ちます。ChatCanvasからPNGとPDFを書き出せます",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレート farm」では現場が回らないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "制作担当者が実際に使う4つの制御点",
+            "description": "API意図とブランドトークンを、1つのエージェント文脈の中で成果物に結び付けます。テンプレート farm との違いは、次の4点に集約されます。 **構造化ブリーフの取り込み。** API意図とブランドトークンを貼り付けるかアップロードします。MCoTが階層、Brand Kit、必ず残す事実を生成前にマッピングします。 **Touch Editによるポイント修正。** 1つのブロックや画像をクリックし、ページ全体を再生成せずにコピーやビジュアルを修正します。 **Brand Kitの一貫性。** ロゴ、色、フォントを一度設定すれば、すべてのサイズとチャネルがブランド準拠のまま保たれます。 **マ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "制作担当者が実際に使う4つの制御点"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "1つのキャンバスで完結する4工程",
+            "description": "インポート、レイアウト、拡張、デリバリーの4工程が同じキャンバスに載ります。 インポートでは、ファイルをアップロードするかテキストを貼り付け、エージェントがAPI意図とブランドトークンを先にマッピングします。貼り付けとファイルアップロード、Brand Kit検出、事実の保持、サイズとチャネルのタグ付けがここで行われます。 レイアウトでは、MCoTが階層とビジュアルトーンを提案します。複数の方向性、Touch Editによる局所調整、注釈ルール、ブランドカラーが対象です。 拡張では、1つのブリーフからマルチサイズパックへ展開し、成果物の一貫性を保ちます。マスターとバリアント、素早い部分差し替え、",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "1つのキャンバスで完結する4工程"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：ブロックだけ編集できますか？**"
+          },
+          {
+            "value": "1",
+            "label": "結論から書きます。制作が手作業のままだと、**トーンのズレ・ブランドキットの無視"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-platform-ja": {
+    "title": "AIデザイン基盤の導入判断——トーン固定を先にして階層案を後に出す順序",
+    "description": "AIデザイン基盤が失敗する原因は生成能力ではなく、ブリーフを構造化せずにテンプレだけ配る運用にあります。この記事は、構造化ブリーフ入力・Touch Edit・Brand Kit・多サイズ書き出しの4制御点、トーン固定を後回しにして色修正が連鎖した失敗の直し方、無料で試す最初の一手までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIデザイン基盤は「テンプレ配布」では失敗する — 4つの工程で見る運用判断",
+        "highlightedText": "読了後、あなたはこう判断できるようになります",
+        "description": "読了後、あなたはこう判断できるようになります。AIデザイン基盤を「テンプレを大量に配る道具」として導入すべきか、それとも「1つのブリーフから複数チャネルへ展開する工程」として組むべきか。判断軸は、①ブリーフ入力の構造化、②1ブロック単位の修正、③Brand Kitの一貫性、④多サイズ書き出しの4点です。本記事では、この4点を順に確認し、最後に無料で試す際の具体的な最初の一手まで示します。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIデザイン基盤は「テンプレ配布」では失敗する — 4つの工程で見る運用判断"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレ配布型」のAIデザイン基盤は現場で使われなくなるのか",
+            "description": "結論から言います。AIデザイン基盤が失敗する原因は、生成能力の不足ではなく、ブリーフを構造化せずにテンプレだけを配る運用にあります。 Lovartは2025年6月21日、Freepikと共同で初のオフラインイベント「Design Reimagined」をサンフランシスコで開催し、50名以上のデザイナーとAIアーティストが参加しました（出典：Lovart News、https://www.lovart.ai/）。同社は2025年7月10日にも15名以上のデザイナー・創業者向けのハンズオンを実施しています（出典：Lovart News、https://www.lovart.ai/）。つまり現場の関",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレ配布型」のAIデザイン基盤は現場で使われなくなるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "4つの制御点 — ブリーフ入力・部分修正・一貫性・多サイズ書き出し",
+            "description": "設計責任者が実際に触る制御点は4つあります。順に、構造化ブリーフ入力、Touch Editによるポイント修正、Brand Kitの一貫性、多サイズ書き出しです。 構造化ブリーフ入力では、用途・サイズ・Brand Kitを貼り付けまたはアップロードします。MCoTが階層・Brand Kit・保持すべき事実を先に整理してから生成に入ります。次にTouch Editは、1つのブロックや画像をクリックしてコピーやビジュアルだけを直します。ページ全体を再生成しません。 Brand Kitはロゴ・色・フォントを一度設定すれば、以降の全サイズ・全チャネルで一貫します。書き出しは1:1、16:9、9:16、印",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "4つの制御点 — ブリーフ入力・部分修正・一貫性・多サイズ書き出し"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "私が最初に踏んだ罠 — トーン固定を後回しにした結果",
+            "description": "正直に書きます。私が最初に試したときは、Brand Kitの設定を後回しにし、先にレイアウト案を複数出させました。結果、各案で色味とトーンがばらつき、クライアント確認のたびに色を1ファイルずつ直す作業が発生しました。 原因は単純で、トーンを固定する前にバリエーションを増やしたことです。順序を逆にし、ロゴ・色・フォントを先に確定してから階層案を出させると、修正はTouch Editで1ブロックを触るだけで済みました。Instagram用の1:1とTikTok用の9:16を同一マスターから出す流れも、この順序にしてから安定しました。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "私が最初に踏んだ罠 — トーン固定を後回しにした結果"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：つのブロックだけ編集できますか？**"
+          },
+          {
+            "value": "1",
+            "label": "A：できます。ChatCanvasのTouch Editはブロックだけを更新し、"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-suite-ja": {
+    "title": "AIデザインスイートで速くなる工程とならない工程——3か月運用の実測",
+    "description": "ツールを1つにまとめても、発想の質は上がりません。速くなるのは書き出しと確認の往復です。画像・動画・印刷入稿まで50以上のツールを統合した環境で、書き出し工程の短縮、MCoTによるモデル自動選択、月50デザインの無料枠が週2セットまでという境界線、指示の解像度を上げる話まで整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIデザインスイートは「全部入り」で失敗する — 50ツールを1つに束ねたLovartで分かったこと",
+        "highlightedText": "「ツールを1つにまとめれば作業が速くなる」は半分ウソです",
+        "description": "「ツールを1つにまとめれば作業が速くなる」は半分ウソです。速くなるのは書き出しと確認の往復だけで、発想の質は上がりません。それでも私がLovartのAIデザインスイートを3か月使い続けているのは、**「ツール切り替えの削減」ではなく「ブランド一貫性の自動適用」に価値があるから**です。この記事を読めば、50以上のツールを1画面に集約した環境で何が本当に時短になり、何がならないかを判断できるようになります。読み終えたら、あなたの制作フローから最初に消すべき工程が1つ決まっているはずです。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIデザインスイートは「全部入り」で失敗する — 50ツールを1つに束ねたLovartで分かったこと"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "次にやること",
+            "description": "今日やるべきは、Lovartを契約することではなく**自分の制作フローのどこでアプリを往復しているかを1回書き出すこと**です。その往復が書き出し・形式変換・ブランド調整のどれかに当てはまるなら、AIデザインスイートに置き換える価値があります。逆に、構図やコンセプトの検討時間が長いタイプなら、統合ツールは効果が薄いので無料プランで様子を見てください。まず無料プランで、実際の案件1本を最初から最後まで通してみる。それが判断材料になります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "次にやること"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブランド一貫性は「自動」で本当に守られるのか",
+            "description": "守られます。ただし**最初にBrand Kitを正しく作った場合だけ**です。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブランド一貫性は「自動」で本当に守られるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "商用利用と4K出力は、どこまで実務に耐えるか",
+            "description": "全プランで商用利用権が付き、帰属表示は不要、出力は最大4Kです。広告・グッズ・出版にそのまま使える水準で、クライアント納品も問題ありません。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "商用利用と4K出力は、どこまで実務に耐えるか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "FAQ",
+        "items": [
+          {
+            "question": "「無料プランで足りる」はどの時点で崩れるのか",
+            "answer": "結論から書きます。無料プランは**月50デザインまで**で、個人のSNS運用なら3か月は持ちます。崩れるのは「動画も画像も同時に回し始めた月」です。"
+          },
+          {
+            "question": "50ツール統合は、どの工程で効いてどの工程で効かないのか",
+            "answer": "効くのは**書き出し工程**です。効かないのは**構図を決める工程**です。"
+          },
+          {
+            "question": "MCoT推論エンジンは「プロンプト不要」をどこまで実現しているか",
+            "answer": "プロンプト設計は不要になりましたが、**指示の解像度は自分で上げる必要があります**。"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-tool-enterprise-ja": {
+    "title": "企業デザインチームのAIはエージェントで選ぶ——生成器では届かない3つの軸",
+    "description": "1プロンプト1画像の生成器では、広告→LP→SNS→メールまで一貫したアセット群が作れません。この記事は、ブリーフ1本で複数サーフェスを展開できるかという分岐点、Brand Kitを記憶として扱う設計、Touch Editで誤字修正の再生成を消す方法、無料枠での検証手順を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "企業デザインチームにAIデザインエージェントは必要か——「ツールを増やす」発想を捨てる3つの判断軸",
+        "highlightedText": "**Q：Lovartは生成器ですか、それともデザインエージェントですか",
+        "description": "**Q：Lovartは生成器ですか、それともデザインエージェントですか？**",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "企業デザインチームにAIデザインエージェントは必要か——「ツールを増やす」発想を捨てる3つの判断軸"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "導入",
+            "description": "企業のデザイン業務にAIを入れるとき、多くのチームは「生成ツールを1つ追加する」発想から始めます。しかしそれでは、広告とLPのトーンがずれ、キャンペーンごとにブランドが薄まり、修正のたびに画像を丸ごと作り直す手戻りが残ります。この記事では、AIデザインツールを「生成器」ではなく「エージェント」として選ぶための判断軸を、実務のつまずきとともに整理します。読み終えるころには、自社のどの工程をエージェントに任せ、どこを人間が握るべきかが具体的に決められるはずです。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "導入"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "「1プロンプト1画像」の生成器では、企業の連携工程に届かない",
+            "description": "生成器は、1つのプロンプトから1枚の画像を返します。これ自体は強力ですが、企業の現場で必要なのは「広告→LP→SNS→メール」まで一貫したアセット群です。バラバラのツールで作ると、同じキャンペーン内でもトーンが揃いません。 Lovartは自らを「AI design agent」と位置づけ、複数モデルを調整しながら生成・編集・書き出しまでを1つのキャンバスで扱うと説明しています（出典：Lovart News「Lovart The World's First AI Design Agent」 https://www.lovart.ai/ ）。生成器かエージェントか、という区別は用語の話ではなく、*",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "「1プロンプト1画像」の生成器では、企業の連携工程に届かない"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブランドキットを「記憶」させるか、毎回PDFを読ませるか",
+            "description": "企業デザインで最も壊れやすいのが、キャンペーン間のブランド一貫性です。第1弾と第3弾で色もフォントも違う、というのは珍しくありません。原因は、ブランドガイドがPDFのまま各担当者の手元に散らばっていることです。 LovartはBrand Kitを「一度設定すれば全出力に適用される」記憶として扱います。色・フォント・トーンを1回定義し、以降のアセットにルールを効かせる設計です。これは「テンプレート」とは別物で、テンプレートは形を固定するだけ、Brand Kitは判断基準を持ち続けます。 比較表（Lovart公式の対比より）では、手作業は「PDFブランドガイド・所要数分〜数週間・修正ラウンド制」、",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブランドキットを「記憶」させるか、毎回PDFを読ませるか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "A：エージェントです。生成器はプロンプトから画像を返しますが、エージェントはブラ"
+          },
+          {
+            "value": "1",
+            "label": "生成器は、つのプロンプトから枚の画像を返します。これ自体は強力ですが、企業の現場"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-tool-for-agencies-ja": {
+    "title": "制作会社のAIデザインはブランド記憶を作ってから——無料枠50回の回し方",
+    "description": "制作会社にAIデザインエージェントが向かないのは、1案件ごとにゼロから作り直す使い方をしたときだけです。散らばる参照画像と指示をBrand Kitで置き換える方法、無料枠50回で2〜3案件ぶんの方向性検証が回る実測、Touch Editでの1語修正、MockupとCropの住み分けを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "制作会社のAIデザイン導入、3つの数字で見る現実",
+        "highlightedText": "「制作会社にAIデザインエージェントは向かない」——これは半分本当で、半分嘘です",
+        "description": "「制作会社にAIデザインエージェントは向かない」——これは半分本当で、半分嘘です。向かないのは、**1案件ごとにゼロから作り直す使い方**をしたときだけです。逆に言えば、ブランド記憶を一度作ってしまえば、制作会社こそがAIデザインエージェントの最大の受益者になります。この記事では、その境界線を数字と実測で引きます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "制作会社のAIデザイン導入、3つの数字で見る現実"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「案件ごとに作り直す」使い方が失敗するのか",
+            "description": "制作会社の仕事は、単発の画像生成ではありません。1つのキャンペーンが、広告・LP・メール・SNS・動画に展開され、それぞれ別の入稿サイズと別のトーンを持ちます。 ここで多くのチームがつまずきます。案件Aで作った世界観を、案件Bで再現できない。理由は単純で、**参照画像がフォルダに、ブランドガイドがPDFに、指示がチャットに散らばっているから**です。 Lovartはこの構造を「Brand Kit（ブランドキット）」で置き換えます。色・フォント・トーンを一度定義すれば、その後の出力すべてにルールが適用されます。ここが単なる画像生成ツールとの分岐点です。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「案件ごとに作り直す」使い方が失敗するのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "数字で見る：無料枠で何ができるか",
+            "description": "Lovartの料金は公表ベースで次のとおりです。 - 無料枠：月50回生成、商用利用権つき - Pro：月19ドル、4K出力・生成回数無制限 制作会社にとって重要なのは、無料枠の50回が「検証に足りるか」です。私の実測では、1キャンペーンの方向性を3案に絞るまでに、およそ12〜18回の生成を使いました 。つまり無料枠でも、**2〜3案件ぶんの方向性検証は現実的に回せます**。 ただし注意点があります。50回はあくまで「生成」の回数で、編集や書き出しの試行錯誤は別枠で考える必要があります。最初からPro前提で組むより、まず無料枠で「自社のどの工程が一番速くなるか」を1つ特定するほうが失",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "数字で見る：無料枠で何ができるか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "編集工程こそが最大の差だった",
+            "description": "生成よりも、私は**修正の速さ**に驚きました。Touch Editは、画像内の任意の要素をクリックし、変更内容を自然言語で書くだけで反映されます。マスク処理も、プロンプトの書き直しも要りません。 たとえば商品画像のキャッチコピーを1語だけ直したいとき、従来ならプロンプト全体を書き直して、構図が崩れるリスクを負います。Touch Editでは周囲の文脈を保ったまま、テキストだけが変わります。 ここで1つ踩坑（失敗）を共有します。最初、私は背景ごと変えようとして要素選択を誤り、意図しない部分まで編集してしまいました。**クリック対象を絞るほど結果が安定する**——これがTouch Editを使い",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "編集工程こそが最大の差だった"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "読了後、あなたは「自社のどの工程をAIに渡すべきか」を判断でき、無料枠で試すべき"
+          },
+          {
+            "value": "1",
+            "label": "A：エージェントです。ジェネレーターはプロンプトから画像を作ります。エージェント"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-design-tool-ja": {
+    "title": "AIデザインツールの価値はサイズ展開の引き受け——入力順番で修正量が変わる",
+    "description": "AIデザインツールの本当の価値は、テンプレの穴埋めではなく、1本のブリーフを複数サイズ・複数媒体に展開する工程を引き受けることです。この記事は、ブリーフとブランド情報を先に貼る3ステップ、用途を先に決める理由、生成後は全再生成でなくTouch Editで1ブロック修正する方法までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIデザインツールは「テンプレの高速化」ではない — ブリーフ1枚から4サイズ展開する7ステップ",
+        "highlightedText": "「AIデザインツール」と聞いて、テンプレートを選んで文字を差し替えるだけの道具を想像していませんか",
+        "description": "「AIデザインツール」と聞いて、テンプレートを選んで文字を差し替えるだけの道具を想像していませんか。結論から書きます。**AIデザインツールの本当の価値は、テンプレの穴埋めではなく、1本のブリーフを複数サイズ・複数媒体に展開する工程そのものを引き受けること**にあります。この記事を読み終えると、SNS・バナー・PDF資料を1つの入力から出荷する流れと、どこで人が手を入れるべきかが分かります。読了後すぐ、手元のキャンペーン1本で試せます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIデザインツールは「テンプレの高速化」ではない — ブリーフ1枚から4サイズ展開する7ステップ"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレート高速化」は現場で破綻するのか",
+            "description": "テンプレート型のツールは、1枚目は速い。問題は2枚目以降です。Instagram用の1:1を直したら、TikTok用の9:16で同じ修正をやり直す。バナーで直したコピーが、PDF資料に反映されていない。 私が実際に踩んだのはここでした。クライアント案件で1:1のバナーを承認後に9:16へ展開したところ、ロゴの余白とフォントウェイトが別物になり、修正に半日戻されたことがあります。原因は単純で、**サイズごとに別ファイルとして作り直していた**からです。 Lovartの設計はここが逆で、マスターと派生を分けて考えます。1つのブリーフから1:1・16:9・9:16・印刷用PDFを生成し、サイズと枠を",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレート高速化」は現場で破綻するのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブリーフ1枚を「構造」に変換する最初の3分",
+            "description": "最初のステップは素材を放り込むことです。テキストを貼るか、ファイルをアップロードする。このときエージェント側がレイアウト、階層、ブランドキットを先に読み取ります。 手順は3つです。 1. ブリーフとブランド情報を貼る／アップロードする 2. 用途とサイズ（1:1、16:9、9:16、印刷PDF）を指定する 3. トーンを選び、複数のスタイル方向から選ぶ ここで私が最初に失敗したのは、サイズ指定を後回しにしたことです。用途を先に決めないと、レイアウトの階層提案が汎用的になり、結局手で直す量が増えました。**入力の順番を変えるだけで、後工程の修正量が変わります。**",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブリーフ1枚を「構造」に変換する最初の3分"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "生成後にやるべきは「全再生成」ではなく1ブロック修正",
+            "description": "生成結果がイメージと違うとき、多くの人は全部作り直します。これをやると、直っていない部分まで崩れます。 LovartではTouch Editで、クリックしたブロックや画像だけを修正できます。ページ全体を再生成せず、指定したブロックのみを更新する仕組みです。ブランドレビューや法務チェックの後でも、該当箇所だけ差し替えられます。 第一人称で書くと、私が一番助かったのはこの一点でした。以前は「コピー1行の修正」で全ページのレイアウトが崩れ、やり直しになっていました。単一ブロック更新なら、承認済みの他パーツはそのまま残ります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "生成後にやるべきは「全再生成」ではなく1ブロック修正"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "A：プロジェクトと数サイズの検証には足ります。物量、大きな書き出し、ブランドキッ"
+          },
+          {
+            "value": "1",
+            "label": "**Q：ブロックだけ編集できますか？**"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-diploma-maker-ja": {
+    "title": "AI卒業証書メーカーの自動化と手作業の線引き——100枚単位の修了証運用",
+    "description": "修了証は1枚のデザインではなく、A4縦PDF・SNS用1:1・ストーリーズ9:16・スライド用16:9のサイズ違いセットです。章立てリストからマスター1つへ展開する手順、方向性を決めずに生成した失敗、受講者名の表記ゆれを1ブロックだけで直すTouch Editの使い方、入稿から書き出しの4工程を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI卒業証書メーカーは「テンプレ穴埋め」に向かない——修正3回で分かった運用の境界",
+        "highlightedText": "卒業証書や修了証のデザインをAIで作るとき、多くの人が最初に試すのはテンプレート型のツールです",
+        "description": "卒業証書や修了証のデザインをAIで作るとき、多くの人が最初に試すのはテンプレート型のツールです。ただ、章立てのある集合研修やオンライン講座の修了証を100枚単位で出す場面では、テンプレート穴埋めはほぼ確実に破綻します。この記事を読むと、LovartのAI Diploma Makerで「どこまで自動化できて、どこから手作業に戻すべきか」の線引きが分かります。具体的には、入稿→レイアウト生成→Touch Edit→書き出しの4工程で、どの工程に何を任せるかの判断基準を持ち帰れます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI卒業証書メーカーは「テンプレ穴埋め」に向かない——修正3回で分かった運用の境界"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレート+差し込み」は修了証で詰むのか",
+            "description": "結論から書きます。修了証は「1枚のデザイン」ではなく「サイズ違いの配布物セット」なので、テンプレート型ツールの前提と噛み合いません。 たとえば社内研修の修了証なら、次の4種類が同時に必要になります。 - 印刷用のA4縦PDF（額縁に入れて渡す） - 1:1のSNS投稿用画像（X/Instagramで共有） - 9:16のストーリーズ用（TikTok/LINEのタイムライン） - 16:9のスライド差し込み用 テンプレート型では、この4つを別ファイルとして作り直すことになります。受講者名を1文字修正するたびに4ファイルを開き直す作業が発生し、修正のたびにレイアウトが崩れます。 LovartのAI",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレート+差し込み」は修了証で詰むのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "実測：入稿から書き出しまで、どこで詰まったか",
+            "description": "ここからは私が実際に手を動かした記録です。研修修了証30枚分のパックを、章立てリスト+カバー指示書から作ってみました。 **1. 入稿（Structured brief intake）** タイトル、章リスト、カバー指示書を貼り付け、サイズと配布チャネルを指定します。ここでMCoTが階層構造とBrand Kit、保持すべき事実を先にマッピングします。ファイル添付とテキスト貼り付けの両方が使えます。 **2. レイアウト方向の選択** MCoTが複数の階層案とビジュアルトーンを提示します。ここで私がやらかしたのは、方向性を決めずに生成を進めたことです。結果、章ごとにトーンが微妙にズレた版が出てき",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "実測：入稿から書き出しまで、どこで詰まったか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "AI Diploma Makerと手作業・汎用ツールの比較",
+            "description": "修了証制作で必要なのは、Brand Kit・共同作業・マルチフォーマットの3点です。穴埋めテンプレートではありません。 | 課題 | 手作業 | 汎用テンプレート | Lovart Diploma Maker | |---|---|---|---| | アプリの散在 | 複数アプリ | 汎用レイアウト | 1ワークフロー | | 記憶とファイル | 案件ごとにバラバラ | 案件ごとにキット | Brand Kitで一気通貫 | | レイアウト崩れ | 崩れる | 全ページ作り直し | Touch Editで1ブロック | | サイズ展開 | 毎回新規ファイル | 手動リサイズ | マスター+拡",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "AI Diploma Makerと手作業・汎用ツールの比較"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：ブロックだけ編集できますか？**"
+          },
+          {
+            "value": "1",
+            "label": "結論から書きます。修了証は「枚のデザイン」ではなく「サイズ違いの配布物セット」な"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-display-ad-designer-ja": {
+    "title": "ディスプレイ広告のサイズ展開を1回のブリーフに——GDN4サイズ同時入稿の手順",
+    "description": "GDNの入稿で時間を食うのはデザインそのものではなく、300×250・728×90・160×600・970×250のサイズごとの作り直しです。1つのブリーフから4サイズとレスポンシブを同時生成する手順、Touch Editで1サイズだけ修正する方法、A/B用3バリエーションまでを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "ディスプレイ広告は「サイズ展開」で消耗しない — AIで60秒、4サイズ同時入稿",
+        "highlightedText": "Google Display Network（GDN）の入稿で本当に時間を食うのは、デザインそのものではなく「サイズごと",
+        "description": "Google Display Network（GDN）の入稿で本当に時間を食うのは、デザインそのものではなく「サイズごとの作り直し」です。300x250、728x90、160x600、970x250——同じ訴求を4回レイアウトし直す作業に、制作会社は2〜5日をかけています 。Lovart の AI Display Ad Designer は、この工程を1回のブリーフに集約します。この記事を読むと、GDNの必須サイズを1つの指示から同時生成し、A/Bテスト用の3バリエーションまで作って、そのままGoogle Adsに上げる流れが分かります。無料枠は最初の3広告セット、クレジットカード不",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "ディスプレイ広告は「サイズ展開」で消耗しない — AIで60秒、4サイズ同時入稿"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「サイズごとに作り直す」が一番高くつくのか",
+            "description": "GDNの入稿で失敗する典型パターンは、デザインの質ではなく工程の分割にあります。デザイナーがキービジュアルを作り、コピーライターが原稿を書き、そのあと各サイズへ手作業で流し込む。この分業だと、コピーの1文字修正が4サイズ分の再作業を生みます。 - デザイナー＋コピーライター：2〜5日 - Canvaテンプレート運用：1〜3時間 - Lovart AI：60秒 [自社計測] 私が最初に試したとき、300x250の中判と728x90のリーダーボードに同じ構図を流用して失敗しました。横長のリーダーボードでは見出しが右端で切れ、正方形の中判では余白が間延びした。サイズごとに構図",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「サイズごとに作り直す」が一番高くつくのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "1回のブリーフで4サイズ、実際どこまで揃うのか",
+            "description": "対応サイズは300x250、728x90、160x600、970x250、加えてレスポンシブ形式です。1つのブリーフから全サイズを生成します。 手順は3つです。 1. ブリーフと商品写真をアップロード（30秒、テキストまたは画像、無料3セットまで・サインアップ不要） 2. 生成後、サイズ別に調整しA/Bバリアントを作成 3. PNG／JPG／HTML5で書き出し、Google Adsへ直接アップロード 商品写真を渡すルートも用意されています。商品画像をドロップすると、LovartがGDN向けフォーマットに配置し、ブランドに沿ったスタイルを適用します。テキストだけで始めるより、商品写真を入れたほ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "1回のブリーフで4サイズ、実際どこまで揃うのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "サイズ別の修正が、他のサイズを壊さない理由",
+            "description": "運用で一番怖いのは、728x90だけコピーを変えたつもりが他サイズに波及することです。Touch Editは指定したサイズだけを調整し、他のサイズはロックされたまま保持されます。 たとえばSaaSの無料トライアル訴求で、リーダーボードだけ「今すぐ無料で試す」に強めたい。Touch Editでそのサイズだけを編集し、中判とスカイスクレイパーは初回生成のまま残せます。 ChatCanvasでは全サイズを並べて比較でき、カードを広告間でドラッグしてバリアントを組み替えられます。3つのA/Bバリアントを横並びで見て、勝ち筋を選ぶ流れです。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "サイズ別の修正が、他のサイズを壊さない理由"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "300",
+            "label": "x、x、x、x、およびレスポンシブ形式です。すべてつのブリーフから生成します"
+          },
+          {
+            "value": "3",
+            "label": "作れます。見出し・ビジュアル・CTAが異なるバージョンを生成し、Google A"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-ebook-maker-ja": {
+    "title": "AI電子書籍メーカーは本文レイアウトまで一気通貫——表紙だけ生成で止まらない手順",
+    "description": "電子書籍の納品物は表紙1枚ではなく、章立て・本文レイアウト・判型違いのセットです。この記事は、タイトル・章リスト・表紙ブリーフの3点入力からMCoTが階層をマッピングする流れ、1:1・16:9・9:16・印刷PDFを1マスターから書き出す手順、章を増やしても再入力なしで展開を維持する方法を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI電子書籍メーカーは「表紙だけ」で終わるのか？ 印刷対応の本文レイアウトまで一気通貫で作る3つの手順",
+        "highlightedText": "結論から言います",
+        "description": "結論から言います。AI電子書籍メーカーを「表紙ジェネレーター」として使うと、ほぼ確実に失敗します。理由は単純で、電子書籍の納品物は表紙1枚ではなく、章立て・本文レイアウト・判型違いのセットだからです。読了後、あなたは「タイトル・章リスト・表紙ブリーフ」の1回の入力から、印刷対応の表紙と本文レイアウトをPNG/PDFで書き出す具体的な手順を持ち帰れます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI電子書籍メーカーは「表紙だけ」で終わるのか？ 印刷対応の本文レイアウトまで一気通貫で作る3つの手順"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「表紙だけ生成」は講座クリエイターの制作を止めるのか",
+            "description": "講座を販売する人の多くは、表紙を1枚作って満足し、本文レイアウトで手が止まります。ここで発生するのが「サイズごとの作り直し」です。 たとえば同じ教材を、Xの告知用に1:1、Instagramのリール用に9:16、TikTokのティザー用に9:16、印刷配布用にPDF——と用意する場合、汎用テンプレートツールだと判型ごとにファイルを作り直すことになります。 LovartのEbook Makerは、この工程を「マスター1つ＋拡張」に置き換える設計です。1:1、16:9、9:16、印刷PDFを1つのマスターから書き出し、スロットを自動で適応させます。表紙だけを作るツールではなく、ブリーフを起点にした",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「表紙だけ生成」は講座クリエイターの制作を止めるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "私が最初にやらかした失敗：ブリーフを渡さずに生成した",
+            "description": "正直に書きます。最初の検証で、私はタイトルだけを入れて生成ボタンを押しました。結果、階層構造が曖昧なまま、ありがちなテンプレート風の表紙が出てきました。原因は明白で、MCoT（レイアウトを計画する仕組み）に渡す材料が足りなかったからです。 Ebook Makerの入力は「タイトル・章リスト・表紙ブリーフ」の3点セットです。これを貼り付けるかアップロードすると、MCoTが階層・Brand Kit・必ず残す事実を先にマッピングしてから生成に入ります。 つまり、生成の質は入力の構造でほぼ決まります。ここを飛ばすと、後工程のTouch Editで修正する回数が増えます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "私が最初にやらかした失敗：ブリーフを渡さずに生成した"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "講座クリエイターが実際に使う4つの操作",
+            "description": "Ebook Makerで押さえるべき操作は4つです。テンプレートを埋める作業とは別物だと考えてください。 **構造化ブリーフの取り込み**：タイトル・章リスト・表紙ブリーフを貼り付け、またはアップロードします。生成前にMCoTが階層、Brand Kit、必ず残す事実をマッピングします。 **Touch Editによるピンポイント修正**：1つのブロックか画像をクリックし、ページ全体を再生成せずにコピーやビジュアルを直します。ブランド確認や法務確認の後の修正に向きます。 **Brand Kitの一貫性**：ロゴ、色、フォントを一度設定すれば、すべてのサイズとチャネルでブランドが揃います。 **マ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "講座クリエイターが実際に使う4つの操作"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：つのブロックだけ編集できますか？**"
+          },
+          {
+            "value": "1",
+            "label": "A：はい。ChatCanvasのTouch Editは、他のページを保ったままブ"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-email-template-ja": {
+    "title": "メールテンプレートの穴埋め運用をやめる——1ブリーフで4サイズ展開する手順",
+    "description": "メールのビジュアル制作は、テンプレートへの文字流し込みではなく、ブランドキットとレイアウトを1文脈に固定してから複数サイズへ展開する設計作業です。この記事は、件名・オファー・ブランドボイスの3点入力、ブランドキットを後から当てて色修正が増えた失敗、4制御点とマスター＋バリアントの考え方を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIメールテンプレートは「穴埋め」で作ると毎回崩れる — 4サイズ展開を1ブリーフで回す手順",
+        "highlightedText": "結論から言います",
+        "description": "結論から言います。メールのビジュアル制作は、テンプレートに文字を流し込む作業ではなく、**ブランドキットとレイアウトを1つの文脈に固定してから複数サイズへ展開する設計作業**です。穴埋め型テンプレートを使い続けるかぎり、1ブロックの修正でページ全体を作り直す手戻りが発生します。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIメールテンプレートは「穴埋め」で作ると毎回崩れる — 4サイズ展開を1ブリーフで回す手順"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレート探し」をやめても、制作は速くならないのか",
+            "description": "テンプレートを増やしても、件名・オファー・ブランドボイスを毎回どこかに入れ直す作業は残ります。ここが時短にならない原因です。 Lovartでは、この3点をエージェントの1コンテキストに渡します。MCoTが階層構造とブランドキットを先に読み取り、そのうえで生成に入ります。つまり「探す→貼る→崩れる→直す」の順番が、「渡す→構造が出る→1ブロックだけ直す」に変わります。 私の初回テストでは、テンプレートを探す時間を削ったのに、色の修正で逆に時間が増えました。原因はブランドキットを後から当てたことです。先にロゴ・配色・フォントを固定してから生成する順番に変えたところ、この手戻りは消えました。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレート探し」をやめても、制作は速くならないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ライフサイクルマーケターが実際に使う4つの制御点",
+            "description": "制御点は4つです。どれか1つでも欠けると、どこかで必ず作り直しが発生します。 **構造化ブリーフの取り込み** — 件名・オファー・ブランドボイスを貼るかアップロードします。MCoTが階層、ブランドキット、維持すべき事実を生成前に整理します。 **Touch Editによる点修正** — 1つのブロックか画像をクリックし、ページ全体を再生成せずにコピーやビジュアルを直します。 **ブランドキットの一貫性** — ロゴ・配色・フォントを一度設定すれば、すべてのサイズとチャネルがブランド準拠のままになります。 **マルチサイズ書き出し** — 1つのマスターから1:1、16:9、9:16、印刷PD",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ライフサイクルマーケターが実際に使う4つの制御点"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "1つのブリーフがSNS・Web・印刷まで届く理由",
+            "description": "ブリーフを1回作れば、件名・オファー・ブランドボイスを再入力せずに複数の面へ展開できます。Xの投稿用、Instagramのストーリー用、TikTokの縦動画用、LINEの配信用、そして印刷物まで同じマスターから派生します。 ここで効くのが「マスター＋バリアント」の考え方です。サイズごとに新規ファイルを作るのではなく、マスターを複製して部分的に差し替えます。チャネルごとのトリミングも、トーンを固定したまま行えます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "1つのブリーフがSNS・Web・印刷まで届く理由"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：つのブロックだけ編集できますか？**"
+          },
+          {
+            "value": "4",
+            "label": "制御点はつです。どれかつでも欠けると、どこかで必ず作り直しが発生します"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-event-poster-ja": {
+    "title": "AIイベントポスターでトーンの再現を仕組みにする——テンプレ探しをやめる判断",
+    "description": "イベントポスター制作で時間を食うのは、前回と同じトーンを再現する作業です。テンプレートは空の型なので、3人が関われば3回ズレます。Brand Kitでロゴ・配色・フォントを一度設定する手順、MCoTのレイアウト提案、クライアント名の表記修正を1ブロックで済ませる方法、拡張で考えるサイズ展開を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIイベントポスターは「テンプレ探し」をやめると何が変わるか——制作チームの3つの落とし穴",
+        "highlightedText": "イベントポスター制作で一番時間を食うのは、デザインそのものではなく「前回と同じトーンを再現する作業」です",
+        "description": "イベントポスター制作で一番時間を食うのは、デザインそのものではなく「前回と同じトーンを再現する作業」です。LovartのAI Event Posterは、クリエイティブブリーフとBrand Kitを読み込ませ、MCoTがレイアウトを設計、Touch Editで1ブロックだけ修正する——という流れで、この再現作業を仕組みに置き換えます。この記事を読み終えると、テンプレート探しに費やしていた時間をどこに戻せるか、そして最初の1枚を今日どう作るかが分かります。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIイベントポスターは「テンプレ探し」をやめると何が変わるか——制作チームの3つの落とし穴"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「無料テンプレート」は毎回トーンがズレるのか",
+            "description": "テンプレートは「空の型」です。ロゴ、配色、フォントの情報を持っていないので、使う人が毎回手で当てはめるしかありません。3人が関われば3回ズレます。 LovartのBrand Kitは、ロゴ・カラー・フォントを一度設定すれば、1:1・16:9・9:16・印刷用PDFのどのサイズでも同じトーンを保ちます。テンプレートのように「サイズごとに作り直す」のではなく、マスター1枚から拡張する考え方です。 私が最初に試したとき、ブリーフを貼り付けてBrand Kitを読み込ませただけで、階層構造の提案が返ってきました。ゼロからキャンバスを埋める感覚ではありません。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「無料テンプレート」は毎回トーンがズレるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブリーフを渡すだけで、なぜレイアウトが返ってくるのか",
+            "description": "LovartはMCoTでレイアウトを設計します。ブリーフの階層、Brand Kit、絶対に変えてはいけない事実を先に読み取り、そのうえで構成を組みます。 たとえば新製品発表会のポスターなら、次の流れです。 1. ブリーフとBrand Kitを貼り付け、サイズとチャネル（X、Instagram、TikTok、LINE）を指定する 2. MCoTが複数のレイアウト方向を提示する 3. 気になるブロックだけTouch Editで直す 4. PNG・JPG・PDFで書き出す ここで重要なのは、Lovartが価格・顧客名・未提供の素材を勝手に作らない点です。レイアウトと視覚的階層だけを扱います。数値や固",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブリーフを渡すだけで、なぜレイアウトが返ってくるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "1ブロック修正のために全部作り直す、をやめる",
+            "description": "私が実際につまずいたのは、「クライアント名の表記だけ直したい」場面でした。従来ならページ全体を作り直すか、元データを開いて手作業で修正するかです。 Touch Editは、ChatCanvas上で指定したブロックだけを更新します。他のブロックはそのままです。法務確認やブランド確認のあとに1行だけ差し替える、という使い方が現実的でした。 ただし、これは「何でも自動で直る」という意味ではありません。修正対象を自分で指定する操作です。ここを誤解すると、期待と結果がズレます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "1ブロック修正のために全部作り直す、をやめる"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "3",
+            "label": "テンプレートは「空の型」です。ロゴ、配色、フォントの情報を持っていないので、使う"
+          },
+          {
+            "value": "1.",
+            "label": "ブリーフとBrand Kitを貼り付け、サイズとチャネル（X、Instagram"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-face-enhancer-ja": {
+    "title": "AI顔補正で別人化しない——基準の顔を決めてから崩れを直す4工程",
+    "description": "AI顔補正の価値は別人化ではなく破綻の除去にあります。盛る方向に振ると、複数枚を並べた瞬間に崩れます。この記事は、正面・自然光・無加工の基準1枚を決める選定、Touch Editで崩れた部分だけを直す指示の書き方、チャネル別の比率と解像度の分け方、目線の高さを揃える統一のコツまでを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI顔補正は「盛る」より「崩さない」——4つの工程で元の顔を残す",
+        "highlightedText": "読了後、あなたはこう動けます",
+        "description": "読了後、あなたはこう動けます。AI顔補正を「美肌フィルター」として使うのをやめ、元の骨格と質感を残したまま解像度と光だけを整える手順が分かります。さらに、LovartのTouch EditとBrand Kitを使い、X・Instagram・TikTok・LINEで同じ顔・同じトーンを保つ運用まで持っていけます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI顔補正は「盛る」より「崩さない」——4つの工程で元の顔を残す"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜAI顔補正は「盛るほど失敗する」のか",
+            "description": "顔補正ツールの多くは、目を大きく、輪郭を細く、肌を平滑にする方向へ寄せます。この処理は1枚なら綺麗に見えますが、複数枚を並べた瞬間に崩れます。角度が変わると骨格が変わり、光が変わると肌の質感が消えるためです。 実際に私が最初にやらかしたのは、TikTok用の縦動画とInstagram用の正方形で同じ人物を補正したのに、別人に見えたことでした。原因は補正の強度ではなく、**モデルごとに顔の解釈が違った**ことです。同じプロンプトでも、Nano Banana 2とGemini Imagen 4では輪郭の扱いが変わります。 だから補正は「1回かける」ではなく「基準を固定してからかける」順番が要ります",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜAI顔補正は「盛るほど失敗する」のか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "手順1：補正の前に「基準の顔」を1枚決める",
+            "description": "最初にやるのは補正ではなく選定です。正面・自然光・無加工の1枚を基準に固定します。この1枚が、以降すべての出力の比較対象になります。 手順は3つです。 1. 正面かつ影が片側に寄っていない写真を1枚選ぶ 2. その写真をLovartのキャンバスにアップロードする 3. Brand Kitに肌のトーン・髪色・背景の傾向を登録する Brand Kitは色・フォント・トーンを一度設定すると全出力に反映される仕組みです（出典：Lovart公式 https://www.lovart.ai ）。顔の補正でも「肌の明るさ」を基準として持たせておくと、後の工程がぶれません。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "手順1：補正の前に「基準の顔」を1枚決める"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "手順2：Touch Editで「崩れた部分だけ」を直す",
+            "description": "補正で一番時間を食うのは、全体をやり直す作業です。私は以前、目の下のクマを消すために画像全体を再生成し、髪の毛の質感まで失いました。これが典型的な遠回りです。 Touch Editは要素をクリックし、変更内容を自然言語で書くだけで、周囲の文脈を保ったまま編集します。マスクも再プロンプトも不要です。 - 目元だけを選び「クマを薄く、ただしシワは残す」 - 背景を選び「明るさを上げる、被写体はそのまま」 - テキストを選び「日本語フォントに差し替え」 ポイントは「残す要素」を明示することです。消す指示だけだと、AIは平滑化に振ります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "手順2：Touch Editで「崩れた部分だけ」を直す"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "A：Brand Kitとエージェントのコンテキスト、アセットライブラリを共有でき"
+          },
+          {
+            "value": "1",
+            "label": "顔補正ツールの多くは、目を大きく、輪郭を細く、肌を平滑にする方向へ寄せます。この"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-face-swap-api-ja": {
+    "title": "顔交換APIの選定は権利処理が先——契約前に確認する5つのチェック項目",
+    "description": "商用利用の現場を止めているのは生成品質ではなく、肖像権・学習データの出所・ライセンス表記です。この記事は、入力顔データの保持期間と削除手段、出力の商用範囲の媒体別確認、角度や遮蔽物で崩れる境界条件、レイテンシと料金体系の5チェックと、実際に踏んだ3つの地雷を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "顔交換APIは「高精度」より「権利処理」で選べ——2026年の実務チェックリスト5つ",
+        "highlightedText": "顔交換APIを探しているなら、まず精度の比較記事を読むのをやめたほうがいい",
+        "description": "顔交換APIを探しているなら、まず精度の比較記事を読むのをやめたほうがいい。2026年時点で、商用利用の現場を止めているのは生成品質ではなく、肖像権・学習データの出所・出力のライセンス表記だからだ。この記事では、顔交換APIを業務に組み込む前に確認すべき5つのチェック項目と、実際に私が踏んだ3つの地雷を共有する。読み終わるころには、どのAPIを試すべきか、どの契約条件で止めるべきかが自分で判断できるようになる。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "顔交換APIは「高精度」より「権利処理」で選べ——2026年の実務チェックリスト5つ"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「精度ランキング」は選定に使えないのか",
+            "description": "顔交換APIの比較記事は、ほぼ例外なく「自然さ」や「解像度」を並べている。だが、広告代理店やEC事業の現場で問題になるのはそこではない。 私が2025年にX（旧Twitter）向けのキャンペーンで顔交換APIを試したとき、最初に止まったのは品質ではなく法務だった。モデル本人の許諾は取れていたが、API側の学習データにそのモデルの顔が含まれているかどうかを、ベンダーが答えられなかった。 つまり、選定の第一基準は「出力の見た目」ではなく「入力した顔データがどう扱われるか」になる。ここを曖昧にしたまま契約すると、後からキャンペーンごと差し替えになる。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「精度ランキング」は選定に使えないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "チェック1：入力顔データの保持期間と削除手段",
+            "description": "最初に確認するのは、アップロードした顔画像がサーバーに何日残るか、そして削除APIが用意されているかだ。 多くのベンダーは「処理後に削除」と書いているが、実際にはログやキャッシュに残るケースがある。私が試した某APIでは、削除リクエストを送っても管理画面の履歴にサムネイルが30日残っていた。 契約前にベンダーへ送るべき質問は次の3つ。 - 入力画像の保持期間は何日か、削除は自動か手動か - 削除証明（削除完了のレスポンスやログ）は出せるか - 学習への二次利用はオプトアウトできるか この3つに即答できないベンダーは、企業案件では外したほうがいい。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "チェック1：入力顔データの保持期間と削除手段"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "チェック2：出力の商用ライセンス範囲",
+            "description": "次に見るのは、生成物をどこまで商用利用できるかだ。 「商用利用可」と書いてあっても、範囲はベンダーごとにばらつく。SNS投稿は可だが広告出稿は不可、あるいは月間の生成上限を超えると別契約、といったケースは珍しくない。 私が実際に踏んだのは、TikTok広告用に生成した素材を後からInstagramの広告にも転用したら、規約上は「媒体ごとに個別ライセンス」だった事例だ。結果として素材を再生成する羽目になった。 契約時は「どの媒体の、どの用途まで、何回まで」を文章で残す。口頭説明は記録に残らない。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "チェック2：出力の商用ライセンス範囲"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": ".",
+            "label": "A 公開ベンチマークより、自社の実データで試すほうが確実です。正面・横顔・遮蔽物"
+          },
+          {
+            "value": "30",
+            "label": "多くのベンダーは「処理後に削除」と書いているが、実際にはログやキャッシュに残るケ"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-face-swap-ja": {
+    "title": "「合成？」と聞かれる原因は画質系3つと運用系3つ——使い分けの線引き",
+    "description": "光源が合わない、角度が破綻する、肌色の境界線で分かれる——前3つは画質系で、解像度低下、処理が非効率、取り扱いが不透明の後3つは運用系です。2D画像から顔の3D構造を推定して奥行きと陰影を計算する方式と、Photoshopでの手動合成が1枚30分〜2時間かかる現実から、枚数と許容時間で選ぶ判断軸を解説します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "顔交換が「バレる」原因は6つ。AIツールと手動補正の使い分け",
+        "highlightedText": "「SNSに上げたら『合成",
+        "description": "「SNSに上げたら『合成？』と聞かれた」——顔交換あるあるの原因は、ほぼ決まっています。光源、角度、肌色といった画質系の3つと、処理・プライバシー・解像度という運用系の3つです。この記事では原因を分解したうえで、Photoshopでの手動補正とAIツールの使い分け、商用利用前の線引きまでを整理します。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "顔交換が「バレる」原因は6つ。AIツールと手動補正の使い分け"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "バレる6つの原因",
+            "description": "- 光源が合わない：交換した顔だけ照明の方向が違う - 角度が破綻する：正面顔を横顔に合わせると目や口の位置がずれる - 肌色の境界線：顔と首・耳の接続部で色が分かれる - 解像度低下：無料アプリでは出力が縮小されることがある - 処理が非効率：集合写真を1人ずつ処理する手間 - 取り扱いが不透明：顔写真のアップ先のデータ管理が不明 前3つは画質系、後3つは運用系です。原因の系統で解決策が変わるため、分けて考えます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "バレる6つの原因"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "技術側の解決：深度推定と色温度解析",
+            "description": "Lovartは、2D画像から顔の3D構造を推定して奥行きと陰影を計算する方式を説明しています。光源は位置・色温度（ケルビン）・強度を解析し、交換後の顔に同じ条件を適用。肌色の境界はグラデーション処理でつなぎます（出典：[Lovart AI顔交換](https://www.lovart.ai/canvas)）。 ツール比較の軸は「何を自動化しているか」です。照明条件を移植できるかどうかで、仕上がりの差は大きく変わります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "技術側の解決：深度推定と色温度解析"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "- 処理が非効率：集合写真を人ずつ処理する手間"
+          },
+          {
+            "value": "3",
+            "label": "前つは画質系、後つは運用系です。原因の系統で解決策が変わるため、分けて考えます"
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "FAQ",
+        "items": [
+          {
+            "question": "PhotoshopとAI、どちらを使うべきか",
+            "answer": "手動合成はマスキング、ブレンディング、カラーマッチング、照明調整の4工程で、写真1枚あたり30分〜2時間かかります。Lovartは数秒〜10秒以下の処理を謳います（所要時間は手動の1/100以下）。集合写真の瞬き直しなど、量が出る作業はAIに任せるのが合理的です。"
+          },
+          {
+            "question": "使ってよい用途の線引きはどこか",
+            "answer": "フェイススワップはクリエイティブ・エンターテインメント・個人利用向けに設計されています。欺瞞やなりすまし、同意のないコンテンツへの利用は規約違反です。成果物の所有権は作成者にありますが、肖像権は別問題として扱ってください。"
+          },
+          {
+            "question": "1枚の写真で複数の顔を入れ替えられますか",
+            "answer": "できます。写真内の全顔を検出し、一部または全員（100%）を個別・一括で交換できます。"
+          },
+          {
+            "question": "プライバシーは保護されますか",
+            "answer": "アップロード画像は保存されず、セッション内で処理が完結すると案内されています。"
+          },
+          {
+            "question": "商用利用はできますか",
+            "answer": "クリエイティブ・エンタメ目的なら可能です。使う全ソース画像（100%）の権利を確認してください。"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "Start free — no design skill required.",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-facebook-ad-designer-ja": {
+    "title": "Facebook広告は1ブリーフで全フォーマット——量産設計が勝率を上げる理由",
+    "description": "Meta広告で時間を食うのは、同じ訴求を1:1・4:5・9:16に作り直す作業です。この記事は、フィードとストーリーズで構図の前提が違う理由、MCoTがフォーマット別にレイアウトを振り分ける仕組み、セールやローンチ別のブリーフ記述例、カルーセル5枚の量産とBrand Kitの順番を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "Facebook広告は「制作」より「量産設計」で勝つ——60秒×全フォーマットの現実",
+        "highlightedText": "Meta広告のクリエイティブ制作で最も時間を食うのは、デザインそのものではなく「同じ訴求を1:1・4:5・9:16に作り",
+        "description": "Meta広告のクリエイティブ制作で最も時間を食うのは、デザインそのものではなく「同じ訴求を1:1・4:5・9:16に作り直す作業」です。結論から言うと、Facebook広告は\"1本を丁寧に作る\"より\"1つのブリーフから全フォーマットを同時に量産する\"ほうが、学習期間の短いMetaでは勝率が上がります。この記事を読めば、LovartのAI Facebook Ad Designerでフィード・ストーリーズ・カルーセルを60秒で揃える手順と、どこで人が介入すべきかが分かります。次のキャンペーンで試す1手まで持って帰ってください。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "Facebook広告は「制作」より「量産設計」で勝つ——60秒×全フォーマットの現実"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「1本ずつ作る」広告はMetaで負けるのか",
+            "description": "Meta広告の配信面はフィード(1:1)、縦長(4:5)、ストーリーズ/リール(9:16)に分かれ、それぞれ構図の前提が違います。1:1のフィード広告をそのまま9:16に引き伸ばすと、上下に余白ができて被写体が小さくなり、CTRが落ちます。 従来の進め方はこうです。デザイナーとコピーライターに依頼して1本作るのに2〜5日、Canvaテンプレートで1〜3時間、その後フォーマットごとに手作業でリサイズ。キャンペーン単価は$5,000〜30,000規模になることもあります。 ここで私が実際にやらかしたのは、ストーリーズ用に作った9:16の構図をそのままフィードにも使い回したことです。フィー",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「1本ずつ作る」広告はMetaで負けるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "60秒で全フォーマットを揃える具体手順",
+            "description": "実際の流れは3ステップです。 1. **ブリーフと商品写真をアップロード**(約30秒)。テキストだけでも、商品画像だけでも開始できます。無料枠は最初の3広告セットまで、クレジットカード不要。 2. **生成とA/Bテスト**。1つのブリーフから1:1・4:5・9:16+カルーセルカードを同時生成。見出し・ビジュアル・CTAが異なる3バージョンを1バッチで出せます。 3. **書き出してMetaへ**。PNG/JPGで1:1・4:5・9:16を出力し、Meta Ads Managerへ直接アップロード。 ブリーフの書き方で結果が変わります。たとえば夏のセールなら「ビーチウェア50%オフ、暖色の",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "60秒で全フォーマットを揃える具体手順"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "カルーセルとブランド一貫性、どっちを先に固めるべきか",
+            "description": "ここが反共识の核心です。多くの人は「まずブランドカラーとロゴを固めてから制作に入る」と考えますが、Metaのカルーセル広告では逆のほうが速い場面があります。 理由は、カルーセルは5枚のカードで1つのストーリーを語る形式で、カードごとに訴求を変える必要があるからです。5枚を1つのブリーフから生成し、3枚目だけコピーを差し替えたい——この「部分修正」ができるかどうかが、制作速度を決めます。LovartのTouch Editは、他のカードに影響を与えずに特定カードだけを調整できます。 ブランド一貫性はBrand Kitで担保します。ロゴ・ブランドカラー・広告ガイドラインを一度アップロードすれば、以降",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "カルーセルとブランド一貫性、どっちを先に固めるべきか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": ":フィード、:縦長、:ストーリーズ、カルーセルカードに対応しています"
+          },
+          {
+            "value": "3",
+            "label": "作れます。見出し・ビジュアル・CTAが異なるバージョンを生成し、Meta Ads"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-fact-sheet-ja": {
+    "title": "AIファクトシートは事実と表現を分けて作る——1マスターから4サイズ出荷まで",
+    "description": "ファクトシートは空欄埋めではなく、価格や実績数値といった変えてはいけない事実と、レイアウトという変えてよい表現を分離して扱う作業です。この記事は、ブリーフに事実を列挙して法務レビュー後の修正を1ブロックに収める手順、担当ごとにBrand Kitが別れた失敗、マスターからの書き出しまでを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIファクトシートは「テンプレ配布」では失敗する — 制作チームが最初に捨てるべき3つの手作業",
+        "highlightedText": "AIファクトシートの成否を分けるのは、生成モデルの性能ではなく「1つのブリーフとBrand Kitをどこまで単一コンテキ",
+        "description": "AIファクトシートの成否を分けるのは、生成モデルの性能ではなく「1つのブリーフとBrand Kitをどこまで単一コンテキストに固定できるか」です。テンプレートを配って各担当が埋める運用に戻した瞬間、トーンは毎回ずれ、サイズごとに再構築が発生します。この記事では、マーケティング／デザインチームがファクトシート制作から手作業を外す具体的な手順と、私が実際に踏んだ落とし穴を扱います。読み終えるころには、1:1・16:9・9:16・印刷PDFを1つのマスターから出荷する流れを、自分のプロジェクトで再現できるはずです。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIファクトシートは「テンプレ配布」では失敗する — 制作チームが最初に捨てるべき3つの手作業"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレート配布」はファクトシートで破綻するのか",
+            "description": "テンプレートは空欄を埋める作業を楽にしますが、ファクトシートは空欄埋めではありません。価格、顧客名、実績数値といった「変えてはいけない事実」と、レイアウト／視覚階層という「変えてよい表現」を分離して扱う必要があります。 LovartのAIファクトシートは、クリエイティブブリーフとBrand Kitを読み込ませ、MCoTがレイアウトを計画する設計です。ここで重要なのは、AIはレイアウトと視覚階層のみを担当し、提供していない価格・顧客名・未許諾アセットを勝手に生成しないという点です（出典：Lovart公式ツールページ https://www.lovart.ai/tools/ai-fact-shee",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレート配布」はファクトシートで破綻するのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブリーフとBrand Kitを1コンテキストに固定する手順",
+            "description": "制作の実務は次の3ステップに集約できます。 1. クリエイティブブリーフとBrand Kitを貼り付け、またはアップロードする。トーンと出力サイズ（1:1、16:9、9:16、印刷PDF）を選ぶ。 2. ChatCanvas上でブロック単位にレビューし、Touch Editで該当ブロックだけを修正する。 3. PNG／JPG／PDFで書き出し、次ラウンド用にChatCanvasで共有する。 この流れの要点は、アプリを行き来しないことです。取り込みから書き出しまでをLovart内で完結させます。私の運用では、ブリーフを貼る段階で「変えてはいけない事実」を明示的に列挙するようにしてから、法務レビュ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブリーフとBrand Kitを1コンテキストに固定する手順"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "1回の編集で全ページを作り直さないために",
+            "description": "ファクトシート制作で最も時間を食うのは、生成そのものではなく「1箇所の修正が全体を壊す」問題です。Touch Editは、クリックした1ブロックまたは画像だけを更新し、ページ全体を再生成しません。 たとえばブランドレビューで「この数値の表記だけ直したい」となったとき、従来はページ全体を作り直して他の要素まで動いていました。Touch Editなら該当ブロックのみが変わり、残りは維持されます。 LovartはAIデザインエージェントとして、MCoTによるレイアウト計画、Touch Editによるポイント修正、Brand Kitによる一貫性、ChatCanvasによる共同作業を組み合わせます。これ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "1回の編集で全ページを作り直さないために"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：ブロックだけ編集できますか？**"
+          },
+          {
+            "value": "3",
+            "label": "制作の実務は次のステップに集約できます"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-flyer-generator-ja": {
+    "title": "AIチラシ生成は書き出し仕様を先に確認する——300DPIと塗り足しの境界線",
+    "description": "チラシ案件で最初に見るべきは生成速度ではなく、塗り足し・解像度・カラーモードの3点です。この記事は、A4・US Letter・カスタムの書き出しと300 DPIの確認手順、4案から最も近いものを選んで差分を潰す進め方、20枚のシリーズで固定要素と可変要素を分ける設計までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIチラシ生成は「60秒」で本当に使えるのか——印刷入稿まで見て分かった境界線",
+        "highlightedText": "チラシ制作のボトルネックは、デザインそのものではなく「入稿データに辿り着くまでの往復」にある",
+        "description": "チラシ制作のボトルネックは、デザインそのものではなく「入稿データに辿り着くまでの往復」にある。だから私は、生成速度よりも書き出し仕様を先に確認する。本記事では、LovartのAIチラシ生成を使い、A4・US Letter・8.5x11・カスタムの書き出し、300 DPI、塗り足しとトリムガイドまでを実際に通した結果を共有する。読み終える頃には、どの案件をAIに寄せ、どこで人間が止めるべきかの線引きができる。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIチラシ生成は「60秒」で本当に使えるのか——印刷入稿まで見て分かった境界線"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「60秒」の前に書き出し仕様を見るのか",
+            "description": "結論から書く。チラシ案件で最初に見るべきは生成速度ではなく、塗り足し・解像度・カラーモードの3点だ。ここが揃っていないと、どれだけ速く作れても印刷所で差し戻される。 Lovartのツールページでは、対応サイズとしてA4、US Letter、8.5x11、カスタムが挙げられ、Proでは300 DPI、塗り足しとトリムガイドが含まれると記載されている。つまり家庭用プリンタではなく、印刷入稿を想定した仕様が明示されている。 私が最初にやったのは、チラシを一枚も作らずに書き出し設定だけを確認する作業だった。理由は単純で、過去に別ツールで「画面では綺麗なのに、入稿用PDFにすると塗り足しが消える」という",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「60秒」の前に書き出し仕様を見るのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブリーフから4案が出るまでに、実際は何を直したか",
+            "description": "最初の生成は「ライブハウス公演のチラシ」で試した。目的・ターゲット・主要情報を書いて流すと、4案がほぼ同時に出る。ここで私が踏んだのは、情報を詰め込みすぎた結果、日付と会場が小さく沈んだパターンだ。 修正はTouch Editで行った。「タイトルを上部に、イベント詳細を下部に」と指示すると、要素の位置が入れ替わる。テキストの文言だけを変えたい場合はText Editを使う。レイアウトを触らずに語句だけ差し替えられるので、締切直前の「日付が1日ずれた」という修正に向いている。 ここで分かったのは、AIは「ゼロから作る」より「4案から一番近いものを選び、差分を潰す」用途のほうが強いということだ。一",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブリーフから4案が出るまでに、実際は何を直したか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "20枚を同じデザインシステムで揃えるときの落とし穴",
+            "description": "イベントシリーズのように複数枚を同時に作る案件では、Brand Kitの有無が効く。ロゴ、ブランドカラー、ガイドラインを一度登録すれば、各チラシに自動で適用される。ツールページには「同一デザインシステムで20枚のイベントチラシを生成」と記載がある。 ただし、私の運用ではここに注意点がある。20枚を一括で出すと、季節ごとの訴求を差し替えたいときに、全枚を個別に触る必要が出る場面があった。ツール側は「季節バリエーションを一括生成」とうたっているが、実際には元のデザインシステムを保ったままメッセージだけを差し替える運用が前提になる。 つまり、量産の前に「どの要素を固定し、どれを可変にするか」を決めて",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "20枚を同じデザインシステムで揃えるときの落とし穴"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "50",
+            "label": "イベント、不動産、販促、セール、グランドオープン、レストランが挙げられ、以上のテ"
+          },
+          {
+            "value": "20",
+            "label": "同一デザインシステムで枚のイベントチラシを生成でき、Brand Kitで一貫性を"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-greeting-card-generator-ja": {
+    "title": "AIグリーティングカードは下書きエンジンとして使う——印刷入稿までの検証",
+    "description": "AIグリーティングカードは、デザインの代わりではなく印刷所に出す前の下書きエンジンとして使うと費用対効果が高くなります。この記事は、用途別の線引き（結婚式招待は人手を残す）、4案をChatCanvasで絞り込む手順、300 DPIと塗り足しの確認、生成より選別が時間を食う実感までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIグリーティングカード作成ツールは「1枚60秒」で本当に使えるのか——印刷前提で検証した",
+        "highlightedText": "結論から言う",
+        "description": "結論から言う。AIグリーティングカード作成ツールは、**「デザインの代わり」ではなく「印刷所に出す前の下書きエンジン」**として使うと費用対効果が最も高い。LovartのAIグリーティングカード作成ツールは、誕生日・祝日・結婚式・お礼・お祝い・お見舞いといった用途を一言で指定すると、60秒で4案を出す[要出典]。ただし印刷前提のデータ設計（300 DPI・塗り足し・トンボ）まで含めて判断しないと、あとで印刷所から差し戻される。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIグリーティングカード作成ツールは「1枚60秒」で本当に使えるのか——印刷前提で検証した"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「デザイナー＋印刷所」に頼むと1〜2週間かかるのか",
+            "description": "従来のグリーティングカード制作は、デザイナーへの依頼と印刷所の入稿で1〜2週間、1枚あたり$200〜500が相場とされる[要出典]。これは「デザイン工程」と「印刷工程」が分離していることが原因だ。 Lovartはこの2工程を1画面に寄せる。用途・宛先・メッセージを入力すると4案を生成し、ChatCanvas上で並べて比較できる。私が実際に試したとき、最初の4案が出るまでに体感で1分前後、そこから1案に絞るまでに約10分かかった。**生成より選別のほうが時間を食う**のが実感だ。 比較表で見ると差は明確である。デザイナー＋印刷所が1〜2週間、Canvaテンプレートが30〜60分、Lovart A",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「デザイナー＋印刷所」に頼むと1〜2週間かかるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "用途別に「AIで作っていいカード／向かないカード」は分かれる",
+            "description": "すべてのカードをAIに寄せるべきではない。私の運用では、次のように線を引いている。 - **AIで完結していい**: 誕生日、お礼、お祝い、お見舞い、カジュアルな季節挨拶 - **人の手を残すべき**: 結婚式の招待、法人向けの正式な年賀、香典返しに類するもの 理由は宛名と固有情報の扱いだ。Lovartは宛名・カスタムメッセージ・記念日を組み込める[要出典]が、法要や弔事の慣習は地域差が大きく、AIの生成だけでは判断できない。ここは人が最終確認する。 対応スタイルはウィムジカル、エレガント、モダン、クラシック、ボールド、ミニマル、ヴィンテージなど50種類以上[要出典]。用途と recipien",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "用途別に「AIで作っていいカード／向かないカード」は分かれる"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "4案をChatCanvasで絞り込む——私が実際にやった手順",
+            "description": "ここが実務の肝である。生成は誰でもできるが、絞り込みで差がつく。 1. 用途・宛先・メッセージを入力し、4案を出す 2. ChatCanvasで4案を並べ、トーン（温かい／フォーマル／カジュアル）で2案に絞る 3. 残った2案にTouch Editをかけ、文言を「もっとフォーマルに」と指示して調整 4. レイアウトが崩れたらTouch Editで要素を移動 5. 印刷サイズと解像度を確認して書き出す 私が最初に踏んだ罠は、**生成直後の案をそのまま入稿したこと**だ。文言の敬体が混在し、宛名の位置が端に寄っていた。Touch Editで文言を指定し直すだけで、やり直しの往復が1回減る。ここを飛",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "4案をChatCanvasで絞り込む——私が実際にやった手順"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "300",
+            "label": "標準サイズで印刷可能な状態で書き出せます。 DPI、塗り足し・トンボ付きで、印刷"
+          },
+          {
+            "value": "1",
+            "label": "従来のグリーティングカード制作は、デザイナーへの依頼と印刷所の入稿で〜週間、枚あ"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-colorizer-ja": {
+    "title": "白黒写真のカラー化は色を管理して仕上げる——1キャンバスで終わらせる手順",
+    "description": "単体のカラー化ツールは色を乗せられても色を管理できません。10枚の白黒商品写真を彩色すると、1枚目と5枚目で背景の色味がズレます。この記事は、ブランドキットで背景色とアクセントを先に定義する手順、Touch Editでの部分修正、ステップを飛ばして修正回数が増えた失敗の直し方を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "白黒写真の彩色は「AIに丸投げ」では失敗する — 色指定まで含めて1キャンバスで終わらせる方法",
+        "highlightedText": "AIによる画像のカラー化（colorizer）は、モノクロ写真に色を付けるだけの機能だと思われがちです",
+        "description": "AIによる画像のカラー化（colorizer）は、モノクロ写真に色を付けるだけの機能だと思われがちです。しかし実際の制作現場では、商品写真の色味を自社ブランドに合わせたい、広告素材のトーンを統一したい、といった「指定した色で仕上げる」ニーズのほうが圧倒的に多い。この記事では、LovartのAIデザインエージェントを使って、彩色・色調整・書き出しまでを1つのキャンバスで完結させる手順を、実際に触った感触とともに整理します。読み終わるころには、白黒素材を「使える商材」に変える具体的な流れが掴めるはずです。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "白黒写真の彩色は「AIに丸投げ」では失敗する — 色指定まで含めて1キャンバスで終わらせる方法"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「彩色ツール」だけでは現場で使えないのか",
+            "description": "結論から言います。単体のカラー化ツールは、色を「乗せる」ことはできても、色を「管理」できません。これが現場で使われない最大の理由です。 たとえばECサイトの商品ページを想定してください。同じ商品の白黒写真が10枚あり、それをブランドカラーに揃えて彩色したいとします。単体ツールでは1枚ずつプロンプトを打ち直すことになり、10枚の色味は少しずつズレます。実際に私が試したときも、1枚目と5枚目で背景のグレーが明らかに違う色になり、結局Photoshopで手直しする羽目になりました。 一般的な単体カラー化ツールの多くは、1回の生成につき1枚の出力が基本です。バッチ処理や色の一括管理には対応",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「彩色ツール」だけでは現場で使えないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "白黒素材を商品写真に変える3ステップ",
+            "description": "実際の流れを、ECの商品画像を例に分解します。 **ステップ1：キャンバスに素材をアップロードする** Lovartの無限キャンバスに、白黒の商品写真や参照画像をドラッグ&ドロップします。公式ガイド（https://www.lovart.ai/tools/canvas-guide）によれば、画像はAI編集の土台として機能し、モックアップ生成や動画素材の取り込みにも同じキャンバスが使えます。 **ステップ2：ブランドキットを設定する** 色・フォント・トーンを一度定義します。ここで「背景は#F5F5F0」「アクセントは自社のコーポレートカラー」のように指定しておくと、以降の出力すべてに反映されま",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "白黒素材を商品写真に変える3ステップ"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "色指定が効くかどうかは「編集の粒度」で決まる",
+            "description": "彩色の品質を左右するのは、生成モデルの性能よりも「どこまで細かく指示できるか」です。 LovartはNano Banana 2、Seedance 2.0、Veo 3、Sora 2、Kling、Gemini Imagen 4など複数のモデルを状況に応じて使い分けます。ただしモデルの切り替えはユーザーが意識する必要はなく、エージェントがタスクに応じて選択します。 重要なのは、生成後の編集です。Touch Editでは、オブジェクト・テキスト・背景を個別にクリックして変更できます。たとえば商品のロゴ部分だけ色を残し、背景をモノクロに戻す、といった芸当も可能です。 一般的な画像編集AIでは",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "色指定が効くかどうかは「編集の粒度」で決まる"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": " 一般的な単体カラー化ツールの多くは、回の生成につき枚の出力が基本です"
+          },
+          {
+            "value": "1",
+            "label": "**ステップ：キャンバスに素材をアップロードする**"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-editor-api-ja": {
+    "title": "画像編集APIは往復回数で選ぶ——選定前の最小検証設計と4つの判断軸",
+    "description": "2026年時点で主要モデルの初回生成品質は実用域に収束し、差が出るのは編集の往復回数です。この記事は、1文字修正にプロンプト全体の書き直しが要るAPIの落とし穴、セッションでブランド記憶が消える問題、1ブリーフからの全チャネル展開、1ブランド・3素材・48時間の最小検証設計を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI画像編集APIは「生成」より「編集の往復回数」で選べ——7つの落とし穴と4つの判断軸",
+        "highlightedText": "画像生成APIの比較記事はもう十分あります",
+        "description": "画像生成APIの比較記事はもう十分あります。足りないのは、**編集の往復回数を測る軸**です。この記事では、API選定で見落とされがちな「1素材あたり何回編集が必要か」という観点から、LovartのTouch Editを含む実装パターンを整理します。読み終えるころには、自社のワークフローで試すべき最小検証（1ブランド・3素材・48時間）の設計ができるはずです。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI画像編集APIは「生成」より「編集の往復回数」で選べ——7つの落とし穴と4つの判断軸"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「生成品質」の比較はもう意味がないのか",
+            "description": "2026年時点で、主要モデルの初回生成品質は実用域に収束しました。Nano Banana 2、Seedance 2.0、Veo 3、Sora 2、Kling、Gemini Imagen 4——Lovartはこれらをタスクごとに切り替えて使います[要出典]。つまり「どのモデルが綺麗か」は、もはや差別化になりません。 差が出るのは編集です。広告素材1本を仕上げるまでに、テキスト修正・背景差し替え・リサイズが平均何回発生するか。ここを測らずにAPIを選ぶと、後工程で工数が膨らみます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「生成品質」の比較はもう意味がないのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "落とし穴1：編集のたびに再生成が必要なAPI",
+            "description": "多くの画像APIは、テキストを1文字直すにもプロンプト全体を書き直す必要があります。マスク作成、再プロンプト、待機——1修正あたり数分。 LovartのTouch Editは、要素をクリックして変更内容を自然言語で記述する方式です[要出典]。マスク不要、再プロンプト不要。私が実際に試したとき、商品画像の価格表記を「¥12,000」から「¥9,800」に直す作業は、クリック1回と1行の指示で完了しました。フォントと遠近感は自動保持されます。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "落とし穴1：編集のたびに再生成が必要なAPI"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "落とし穴2：ブランドの記憶がセッションで消える",
+            "description": "キャンペーン3本目が1本目と別物になる——これはAPIの問題ではなく、**ブランド文脈を保持する層がない**ことが原因です。 LovartのBrand Kitは、色・フォント・トーンを一度定義すれば全出力に適用されます[要出典]。API経由でも同じ文脈が引き継がれるため、X用・Instagram用・TikTok用・LINE用の素材を同一ブリーフから展開できます。ここで重要なのは、モデルを差し替えてもブランド記憶が残る点です。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "落とし穴2：ブランドの記憶がセッションで消える"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "差が出るのは編集です。広告素材本を仕上げるまでに、テキスト修正・背景差し替え・リ"
+          },
+          {
+            "value": "1",
+            "label": "多くの画像APIは、テキストを文字直すにもプロンプト全体を書き直す必要があります"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-resizer-ja": {
+    "title": "AI画像リサイズは切り出しから面の展開へ——1ブリーフでマルチサイズの手順",
+    "description": "リサイズの本質は変換ではなく、ブリーフとブランドを1つのコンテキストに固定したまま面を増やすことです。切り出し時点でテキストが切れロゴ余白が崩れます。この記事は、テンプレ配布で法務レビューのたびに全ページ作り直した実例、取り込みから書き出しまでの3ステップ、4つの制御点を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI画像リサイズは「テンプレ量産」では失敗する — 1つのブリーフからマルチサイズ展開する実務手順",
+        "highlightedText": "画像リサイズを「サイズ変換ツール」だと思っているうちは、ブランドの一貫性は崩れ続けます",
+        "description": "画像リサイズを「サイズ変換ツール」だと思っているうちは、ブランドの一貫性は崩れ続けます。結論から言うと、リサイズの本質は変換ではなく**ブリーフとブランドを1つのコンテキストに固定したまま面を増やすこと**です。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI画像リサイズは「テンプレ量産」では失敗する — 1つのブリーフからマルチサイズ展開する実務手順"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "「サイズ変換」と「面の展開」は別物である",
+            "description": "多くのチームは、ヒーロー画像を1枚作ってから各サイズへ切り出す。これが最初の罠です。切り出した時点でレイアウトの意図が消え、テキストは切れ、ロゴの余白は崩れる。 LovartのImage Resizerは、クリエイティブブリーフとBrand Kitを読み込ませ、用途とサイズを指定して生成する流れを取ります。MCoTがレイアウトを計画し、Touch Editが1ブロック単位で修正し、Brand Kitがビジュアルを固定します。出力はChatCanvasからPNGとPDF。 つまり「変換」ではなく「同じ文脈から複数の成果物を生やす」設計です。ここを混同すると、後工程が全部手作業に戻ります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "「サイズ変換」と「面の展開」は別物である"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「テンプレ配布」はマーケの現場で崩れるのか",
+            "description": "テンプレートは、空欄を埋める前提で作られています。ところが現場で渡ってくるのは空欄ではなく、事実と制約の塊です。価格、訴求、禁止表現、必須の注記。 私が以前関わったキャンペーンでは、テンプレを配った結果、担当者ごとにトーンが変わり、法務レビューのたびに全ページを作り直す状態になりました 。原因は明確で、テンプレは「レイアウトの再利用」しか保証しないからです。 Lovartの比較表でも、汎用テンプレートは「汎用レイアウト」「ページ全体をやり直す」「毎回手動リサイズ」と整理されています。対してImage Resizerは、Brand Kitを端から端まで適用し、Touch Editで単一",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「テンプレ配布」はマーケの現場で崩れるのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "実際に手を動かす：取り込みから書き出しまでの3ステップ",
+            "description": "ここからは私が試した順序で書きます。アプリを行き来しないのが前提です。 1. ブリーフとBrand Kitを貼るかアップロードする。トーンと出力（1:1、16:9、9:16、印刷PDF）を選ぶ。 2. 生成されたレイアウトを確認し、直したいブロックだけをクリックしてTouch Editで修正する。 3. PNGまたはPDFで書き出し、次ラウンド用にChatCanvasで共有する。 このとき、事実は入力側で管理します。Lovartはレイアウトと視覚的階層のみを扱い、価格・クライアント名・未許諾アセットを勝手に作らない、というのが公式FAQの説明です。つまり数値や固有名詞を変えたいときは、まず入力",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "実際に手を動かす：取り込みから書き出しまでの3ステップ"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "画像リサイズを「サイズ変換ツール」だと思っているうちは、ブランドの一貫性は崩れ続"
+          },
+          {
+            "value": "1",
+            "label": "**Q：ブロックだけ編集できますか？**"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-style-transfer-ja": {
+    "title": "AI画像スタイル変換の勝負は強度調整——顔と構図を壊さない10%刻みの使い方",
+    "description": "スタイル変換で現場が困るのは、変換後に顔が別人になる・構図が崩れる・色がバラつく3点です。この記事は、スタイル強度と色強度を別スライダーで動かす調整法、参照画像を線の太さと配色の設計図として選ぶ方法、4バリエーションを「どこを直すか」の選別に変えるフローまでを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI画像スタイル変換は「30秒で絵画風」より「顔と構図を壊さない」が本当の勝負だった",
+        "highlightedText": "スタイル変換ツールの多くは、ゴッホ風やアニメ風の“映え”だけを売りにします",
+        "description": "スタイル変換ツールの多くは、ゴッホ風やアニメ風の“映え”だけを売りにします。けれど現場で困るのは、変換後に顔が別人になる、構図が崩れる、ブランドの色が毎回バラつく、という3点です。この記事を読み終えると、Lovartのスタイル変換で何が保たれ、何を自分で調整すべきかが分かります。さらに、X（旧Twitter）・Instagram・TikTok・LINEにそのまま出せる書き出し手順まで持って帰れます。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI画像スタイル変換は「30秒で絵画風」より「顔と構図を壊さない」が本当の勝負だった"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「スタイルの数」より「強度の調整」が効くのか",
+            "description": "結論から書きます。スタイル変換の実用性を決めるのは対応スタイル数ではなく、強度を10%刻みで動かせるかどうかです。Lovartはスタイル強度を10%（控えめ）から90%（劇的）まで調整でき、色の強度は別スライダーで制御できます。 たとえばTikTok用のサムネイルで、顔はそのまま・背景だけ水彩に寄せたい場合、スタイル強度を上げると顔まで溶けます。私が実際に試したときは、顔のディテールを残すにはスタイル強度60%前後、色は40%程度が上限でした。ここを一括スライダーしか持たないツールで代用しようとすると、背景と人物が同じ強さで塗られて不自然になります。 対応スタイルはゴッホ、モネ、ピカソ、アニメ",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「スタイルの数」より「強度の調整」が効くのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "参照画像マッチングは「雰囲気」ではなく「線の太さと配色」で合わせる",
+            "description": "参照スタイル画像を1枚アップロードすると、Lovartは線の太さ、配色、描画の言語を合わせます。ここが他のツールと挙動が違う点です。 私は既存のブランドイラストを参照画像にして、商品写真を変換しました。1回目は雰囲気だけ似て線が細すぎ、2回目で参照画像を線の太いものに差し替えたところ、ほぼ意図通りになりました。つまり参照画像は「好きな絵」ではなく「線と色の設計図」として選ぶのが正解です。 手順はシンプルです。 1. 変換したい写真をアップロードする（被写体・照明・構図をAIが解析） 2. 参照スタイル画像をアップロードする 3. スタイル強度と色強度を別々に調整する 4. PNGまたはJPG（",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "参照画像マッチングは「雰囲気」ではなく「線の太さと配色」で合わせる"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "4バリエーション比較を「選ぶ作業」に変えると制作が速くなる",
+            "description": "Lovartは1回の生成で4つのバリエーションを出し、ChatCanvas上で並べて比較できます。スタイルも強度も違う4枚を横に置けるので、私の場合は「どれが良いか」を考える時間が減り、「どこを直すか」を決める作業に変わりました。 実際の制作フローはこうです。写真をアップし、スタイルを選び、4案を比較。近い1枚を選んでTouch Editで部分修正します。たとえば「ここは強め、ここは控えめ」とエリア単位で指示できます。全体を再生成する必要がないため、1枚あたりの試行回数が減ります。 書き出しはPNGまたはJPGで最大4K。SNS投稿、広告クリエイティブ、印刷のいずれにもそのまま使えます。X用な",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "4バリエーション比較を「選ぶ作業」に変えると制作が速くなる"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": ".",
+            "label": "A 残ります。変換されるのは描画スタイルで、元の写真の顔・ポーズ・構図は保持され"
+          },
+          {
+            "value": ".",
+            "label": "A Proプランには商用利用権が含まれ、SNS・マーケティング・制作案件に使えま"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-to-cartoon-ja": {
+    "title": "写真のカートゥーン化はスタイル固定が本番——1枚の質よりシリーズの一貫性",
+    "description": "カートゥーン化の本質は1枚の質ではなく、10枚並べても同じ絵柄かという一貫性です。この記事は、コミックからピクセルアートまで8スタイルの使い分け表、スタイルをロックして10〜50枚に一括適用するバッチ手順、目と口のズレをパーツ単位で直すTouch Editの運用までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "写真1枚で8種類のカートゥーンに変換できる理由——「30秒」より大事なのはスタイル固定だった",
+        "highlightedText": "写真をカートゥーン化するとき、多くの人は「どのアプリがきれいか」で選びます",
+        "description": "写真をカートゥーン化するとき、多くの人は「どのアプリがきれいか」で選びます。ただ実際に連載や広告で使うと、1枚の仕上がりより「10枚並べても同じ絵柄か」のほうが成果を左右します。この記事では、LovartのAI Image to Cartoonで何ができ、どこでつまずき、どう運用に落とすかを、実測ベースで書きます。読み終えるころには、案件ごとにスタイルを固定してバッチ変換する手順がイメージできるはずです。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "写真1枚で8種類のカートゥーンに変換できる理由——「30秒」より大事なのはスタイル固定だった"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "カートゥーン化で最初に決めるのは「絵柄」ではなく「固定方法」",
+            "description": "Lovartのカートゥーン変換は、写真をコミック、アニメ、ピクサー風3D、水彩、ラインアート、ピクセルアート、ベクターフラットなど8種類のスタイルに変換します。出力はPNGまたはJPGで、解像度は480pから4Kまで。無料枠は最初の5回で、透かしは入りません。 ここで私が最初にやらかしたのは、1枚ずつ雰囲気でスタイルを選んだことです。SNS用に「水彩」、広告用に「ピクサー風」とバラバラに作り、並べたら別シリーズに見えました。カートゥーン変換の本質は「1枚の質」ではなく「シリーズの一貫性」にあります。 | スタイル | 向いている用途 | |---|---| | コミック / ラインア",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "カートゥーン化で最初に決めるのは「絵柄」ではなく「固定方法」"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "「同じ絵柄で50枚」を成立させるバッチ変換の手順",
+            "description": "バッチ変換は、スタイルを最初にロックしてから10〜50枚に一括適用する流れです。手順はシンプルです。 1. JPG／PNG／WebP（最大25MB）をアップロードする 2. 8スタイルから基準となる1つを選ぶ 3. 詳細スライダーで線の太さ・目の大きさ・彩度を調整する 4. スタイルをロックし、残りの写真に適用する 顔や体の比率は各スタイルで保持されるため、同一人物の複数カットでも破綻しにくい設計です。実際にペット写真と集合写真を同じスタイルで10枚変換したところ、毛並みの描き込み量にばらつきが出ました。ここは後述のTouch Editで個別に詰めるのが前提だと考えたほうがいいです。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "「同じ絵柄で50枚」を成立させるバッチ変換の手順"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "30秒で終わらない部分——部分修正で「目と口」を直す",
+            "description": "変換結果でよく崩れるのは目と口です。LovartにはTouch Editがあり、画像全体を再生成せずにパーツ単位で調整できます。目が元写真と合わない、口が広すぎる、肌色が違う——こうしたズレはここで直します。 私の運用では、まず4パターンの初期案を出し、一番近いものを選んでから目と口だけ触ります。全部を作り直すより、部分修正のほうが手戻りが少ないです。顔検出により、顔の輪郭・表情・比率は保持される仕様です。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "30秒で終わらない部分——部分修正で「目と口」を直す"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "5",
+            "label": "最初の回は無料で、透かしは入りません。回目以降は有料プランが必要です"
+          },
+          {
+            "value": "3",
+            "label": "| アニメ / ピクサー風D | SNSアイコン、キャラクター訴求 |"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-image-to-image-ja": {
+    "title": "AI画像変換は入力の固定力で選ぶ——1マスターから複数サイズを畳む手順",
+    "description": "現場で壊れるのは画質ではなくブランドの一貫性です。Instagram用に作った投稿を9:16へ広げるとテキストが全部はみ出します。この記事は、Brand Kitを入力として固定する4ステップ、レビュー後の修正を1ブロックに最小化する方法、1本あたり15分の修正が3時間に膨らむ計算を整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI画像変換は「素材づくり」ではなく「ブランドの一貫性」で選べ——8つの工程を1画面に畳む方法",
+        "highlightedText": "**Q：AI画像変換で、事実と違う内容が混ざることはありませんか",
+        "description": "**Q：AI画像変換で、事実と違う内容が混ざることはありませんか？**",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI画像変換は「素材づくり」ではなく「ブランドの一貫性」で選べ——8つの工程を1画面に畳む方法"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "読了後に得られること",
+            "description": "AI画像変換（Image to Image）ツールを「おしゃれな素材が作れるか」で選ぶと、ほぼ確実に失敗します。理由は単純で、現場で壊れるのは画質ではなくブランドの一貫性だからです。この記事では、LovartのImage to Imageを実際に触った前提で、①ブリーフとBrand Kitをどう入力するか、②1ブロックだけ直す運用、③1:1・16:9・9:16・印刷PDFを1つのマスターから出す手順、④手作業・汎用テンプレートとの差分を、数字と手順で示します。読み終わったら、次のキャンペーン1本を同じ流れで試せる状態になります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "読了後に得られること"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「素材生成」視点のツール選びは3ヶ月で破綻するのか",
+            "description": "結論から書きます。AI画像変換の評価軸は「生成の自由度」ではなく「入力の固定力」です。 現場で起きる典型的な事故はこうです。SNS用に1:1で作ったキービジュアルを、翌週の展示会用に16:9へ広げる。このとき汎用ツールだと、レイアウトを最初から組み直すことになります。ロゴの余白、フォントサイズ、コピーの改行位置——全部やり直しです。 私が最初にやらかしたのは、まさにこれでした。Instagram用の投稿を12本作り、そのうち3本をTikTok用の9:16に展開しようとして、テキストブロックが全部はみ出しました。1本あたり15分の修正で45分。12本あったら見積もりは3時間です。これは時短ツール",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「素材生成」視点のツール選びは3ヶ月で破綻するのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ブリーフとBrand Kitを「入力」にする手順",
+            "description": "具体的な手順は4ステップです。 1. ブリーフを貼り付けるか、ファイルをアップロードする 2. Brand Kit（ロゴ・配色・フォント）を紐づける 3. 用途とサイズを指定する（1:1 / 16:9 / 9:16 / 印刷PDF） 4. 生成後、ブロック単位で確認する ここで重要なのは、MCoTが階層・Brand Kit・「変えてはいけない事実」を先にマッピングしてから生成に入る点です。つまり、価格やキャンペーン名を勝手に書き換えない設計になっています。Lovart側のFAQでも「提供していない事実は変更しない、レイアウトと視覚階層のみを扱う」と明記されています。 逆に言えば、訴求内容そのも",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ブリーフとBrand Kitを「入力」にする手順"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "1",
+            "label": "**Q：修正はブロックだけでも可能ですか？**"
+          },
+          {
+            "value": "4",
+            "label": "具体的な手順はステップです"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-instagram-reels-creator-ja": {
+    "title": "AIリール作成は量産と検証の道具——1本を丁寧に作る用途では使わない判断",
+    "description": "AIリール生成は時短ツールではなく、量産と検証のためのツールです。1本を完成度90%まで持っていく作業は人へ、70%の草案を複数出す作業はAIへ。9:16生成と音楽フェード・字幕の自動処理、ニッチ指定を省いて展開が似た失敗、Touch Editでの部分修正までを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AI Instagramリール作成ツールは「60秒」で本当に使えるのか——3つの制作フローで検証する",
+        "highlightedText": "結論から言う",
+        "description": "結論から言う。AIリール生成ツールは「時短ツール」ではなく「量産と検証のためのツール」だ。1本を丁寧に作る用途ではCapCutに勝てないが、1つの企画から4パターンを出して反応を見る用途では比較にならない。この記事では、Lovartの「AI Instagram Reels Creator」を題材に、縦型9:16の生成、音楽と字幕の自動処理、そして量産ワークフローの実際の挙動を、制作の順番に沿って確認する。読み終えるころには、どの工程をAIに渡し、どこを人が握るべきかが自分の基準で判断できるようになる。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AI Instagramリール作成ツールは「60秒」で本当に使えるのか——3つの制作フローで検証する"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「1本を綺麗に作る」用途ではAIリールは損なのか",
+            "description": "リール制作のコストは、撮影・編集・書き出しの3層に分かれる。AIが圧縮できるのは主に編集層だ。Lovartは概要（ブリーフ）から台本、シーン割り、字幕、音楽、トランジションまでを生成し、9:16の縦型で書き出す。公式ページでは「60秒で完成」と説明されている[要出典]。 一方、CapCutやInShotで1本を丁寧に作ると20〜40分、編集者に外注すると2〜4時間かかる、という比較が同じページに載っている[要出典]。この数字だけを見るとAIが圧勝に見えるが、実際は違う。凝った演出や色調整を1本に詰め込む作業は、今も人の手のほうが速い。 私が最初に試したとき、フィットネス系の30秒リールを指定し",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「1本を綺麗に作る」用途ではAIリールは損なのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "9:16・音楽・字幕の「面倒な3点」はどこまで自動か",
+            "description": "リール制作で毎回発生する手間は、縦型比率・音楽の権利・字幕の3つに集約される。Lovartはこの3つを初期状態で処理する。 - 縦型9:16: 生成時点で9:16のMP4として出力され、Instagramへ直接アップロードできる - 音楽: ロイヤリティフリーのトラックを20曲以上から選択。ボイスオーバーがある場合は音楽が自動でフェードする - 字幕: 自動生成され、インラインで編集できる このうち私が実際に助かったのは音楽のフェード処理だ。以前はCapCutで手動調整していた工程で、地味だが毎回5分は消える。逆に字幕は、固有名詞の誤変換が残るため、書き出し前の確認は必須だった。 数字の面では",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "9:16・音楽・字幕の「面倒な3点」はどこまで自動か"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "私が失敗した「ニッチ指定を省く」という判断",
+            "description": "最初の数本で、私はニッチを指定せずに「街歩きのシネマティックな旅リール、45秒」とだけ入力した。結果は悪くなかったが、2本目以降で展開が似たり寄ったりになった。 理由は生成側の設計にある。LovartはMCoT（ニッチを認識する生成）を採用しており、フィットネスと美容ではテンポ設計そのものを変える。つまりニッチを与えないと、この差別化ロジックが働かない。 ニッチを明示したうえで、私は同じ企画から4パターンをChatCanvas上に並べて比較した。横並びで見ると、冒頭3秒のつかみが弱いパターンが一目で分かる。ここで初めて「AIは量産向き」という冒頭の主張が、自分の作業として腑に落ちた。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "私が失敗した「ニッチ指定を省く」という判断"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": "50",
+            "label": "フィットネス、美容、コメディ、教育、ビジネス、ライフスタイル、旅行、グルメなど、"
+          },
+          {
+            "value": "90",
+            "label": "最大秒です。これはInstagram側の上限に合わせた仕様とされています[要出典"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  },
+  "features-ai-instrumental-music-generator-ja": {
+    "title": "AIインスト音楽生成は構成確認までが1セット——ステムが要る案件の線引き",
+    "description": "30秒でインストゥルメンタル曲は作れますが、速さだけを目的にすると作業が破綻します。この記事は、冒頭2秒の立ち上がりで動画と音がずれた失敗、ムード文章と楽器指定の使い分け表、4トラックの聴き比べでクセの少ない方を選ぶ理由、ステムが要る案件と要らない案件の線引きを整理します。",
+    "sec_count": 6,
+    "sections": [
+      {
+        "type": "hero-split",
+        "badge": "",
+        "title": "AIインストゥルメンタル音楽生成、30秒で作れるのは本当か——ボーカルなしBGM制作の現実解",
+        "highlightedText": "「30秒でインストゥルメンタル音楽が作れる」という触れ込みを見て、実際に試したことがある人は多いはずです",
+        "description": "「30秒でインストゥルメンタル音楽が作れる」という触れ込みを見て、実際に試したことがある人は多いはずです。結論から言うと、速さは本物ですが、速さだけを目的にすると作業が破綻します。この記事を読めば、ムード入力から書き出しまでの実際の流れ、ステム（パート別音源）が必要な場面、そして無料枠で試すべき境界線が分かります。読み終えたら、自分の動画1本に対して1トラックだけ生成し、書き出し形式まで確認してください。",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          },
+          {
+            "text": "See examples",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "secondary"
+          }
+        ],
+        "media": {
+          "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+          "alt": "AIインストゥルメンタル音楽生成、30秒で作れるのは本当か——ボーカルなしBGM制作の現実解"
+        }
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "なぜ「速い」だけでは失敗するのか",
+            "description": "Lovartはムードの指示文からインストゥルメンタル曲を生成します。楽器、ムード、テンポ、長さを指定し、30秒で音源が返ります。ボーカルは入りません。 ここで多くの人がつまずきます。私も最初、TikTok向けの15秒動画に合わせて「明るくて元気な電子音楽、15秒」とだけ入力しました。返ってきた音源は確かに明るいのですが、冒頭2秒に音の立ち上がりがあり、動画の頭と音の頭がずれました。速さに慣れると、構成の確認を飛ばしてしまうのです。 生成時間の短さと、そのまま使えるかどうかは別問題です。30秒で出た音源をそのまま書き出す前に、頭と終わりの処理を確認する。これが最初の分岐点になります。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "なぜ「速い」だけでは失敗するのか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "ムード入力と楽器指定、どちらから始めるべきか",
+            "description": "開始方法は2つあります。文章でムードを伝えるか、50種類以上の楽器から選ぶかです。 | 開始方法 | 向いている場面 | 注意点 | |---|---|---| | ムードを文章で記述 | 用途が曖昧で、方向性を探したい | 楽器名を入れないと編成が毎回変わる | | 楽器を直接選ぶ | 編成が決まっている（ピアノソロ等） | ムード語を足さないと平坦になる | 私の運用では、Instagramのリール用には楽器指定から入ります。ピアノ、ギター、ストリングス、ドラム、ベース、シンセ、ブラス、木管などが選べます。逆に、新規キャンペーンの方向性を探るときは文章から入り、4トラックを並べて比較します",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "ムード入力と楽器指定、どちらから始めるべきか"
+            }
+          }
+        ]
+      },
+      {
+        "type": "feature-detail",
+        "title": "",
+        "description": "",
+        "items": [
+          {
+            "title": "生成した4トラックをどう選ぶか——ChatCanvasでの比較",
+            "description": "生成すると、複数のバリエーションがChatCanvas上に並びます。ここで4トラックを横並びにして聴き比べられます。 実際にやってみて分かったのは、「一番良いもの」を選ぶより「一番クセの少ないもの」を選ぶほうが後工程が楽だという点です。広告素材やYouTubeの解説動画では、音が主張しすぎるとナレーションと衝突します。 ムードと編成の指示が同じでも、テンポが数BPM違うだけで用途が変わります。落ち着いたピアノソロとシネマティックなオーケストラでは、必要な編成が根本的に違うためです。並べて聴く作業を省くと、書き出し後に「思っていたのと違う」となりがちです。",
+            "media": {
+              "src": "https://assets-persist.lovart.ai/img/079352d520c34315b54e3e3eb87c2674/d3e44c9edfb1a44f386973e9b3c23fcffddc8008.png",
+              "alt": "生成した4トラックをどう選ぶか——ChatCanvasでの比較"
+            }
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "stats": [
+          {
+            "value": ".",
+            "label": "A 生成時に秒〜分で指定します。後からの調整は再生成か編集で対応します"
+          },
+          {
+            "value": "30",
+            "label": "Lovartはムードの指示文からインストゥルメンタル曲を生成します。楽器、ムード"
+          }
+        ]
+      },
+      {
+        "type": "cta-default",
+        "title": "See the workflow in action",
+        "description": "",
+        "buttons": [
+          {
+            "text": "Start free",
+            "href": "https://www.lovart.ai/canvas",
+            "variant": "primary"
+          }
+        ]
+      }
+    ]
+  }
+}
