@@ -96,6 +96,9 @@ secrets-local.md
 genflow/.pipeline/
 genflow/bv-skill-v01/*-test.md
 
+# Mimosa security-hook runtime state (baselines/finding ledgers), not code
+.mimosa/
+
 # Tool-usage workspace: scripts/batches/data produced while *using* MFlow.
 # Never on GitHub; deploy/sync.sh pushes them to the server only.
 /ops/
