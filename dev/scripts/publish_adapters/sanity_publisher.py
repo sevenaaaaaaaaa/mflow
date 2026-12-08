@@ -44,6 +44,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "library"))
 import env_guard  # noqa: E402  dev/prod separation: development runs never write production Sanity
 env_guard.install()
+import publish_content_gate  # noqa: E402  blog 发布内容门禁（thin/骨架/TDK/泄漏，BLOCK 即拒发）
 try:
     from md_to_portable_text import md_to_portable_text as md_to_pt
 except Exception as e:  # pragma: no cover
@@ -367,10 +368,15 @@ def find_by_slug_lang(doc_type, slug, lang):
 @env_guard.dry_run_in_development("Sanity 发布 blog")
 def publish_blog(doc, dry_run=True, mode="create"):
     """blog 写入。mode=create：同（slug,language）已存在则拒绝并提示（不再静默跳过/重复建号）；
-    mode=patch：按 slug+language 定位，ifRevisionID 保护，仅更新内容字段（slug/_id 不动）。"""
+    mode=patch：按 slug+language 定位，ifRevisionID 保护，仅更新内容字段（slug/_id 不动）。
+    发布内容门禁：thin/骨架/TDK/泄漏任一 BLOCK 即拒发（MFLOW_SKIP_PUBLISH_GATE=1 可紧急跳过）。"""
     cfg = sanity_cfg()
     if not cfg["token"]:
         return {"ok": False, "error": "未配置 SANITY_TOKEN"}
+    gate_reasons = publish_content_gate.gate_blog_doc(doc)
+    if gate_reasons:
+        return {"ok": False, "gate_blocked": True,
+                "error": "publish-gate BLOCK: " + "; ".join(gate_reasons), "gate": gate_reasons}
     slug = doc["slug"]["current"]
     cur = find_by_slug_lang("blog", slug, doc.get("language", ""))
     if mode == "patch":
