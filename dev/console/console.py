@@ -276,6 +276,15 @@ def llm_config():
     return merged
 
 
+def _openflow_ai_proxy(tenant: str = ""):
+    try:
+        sys.path.insert(0, str(CONSOLE_DIR))
+        import openflow_sdk  # noqa: E402
+        return openflow_sdk.resolve_ai_proxy_config("mflow-geo", tenant=tenant)
+    except Exception:
+        return None
+
+
 def llm_chat(messages, profile="default", max_tokens=4000, timeout=180, project=None):
     cfg = llm_config()
     pr = cfg["profiles"].get(profile) or cfg["profiles"]["default"]
@@ -286,7 +295,9 @@ def llm_chat(messages, profile="default", max_tokens=4000, timeout=180, project=
         ov = (read_json(PROJECTS_DIR / project / "meta.json", {}) or {}).get("llm") or {}
     if ov.get("key") and ov.get("base"):  # P4-4：项目级 Key 覆盖（优先于全局）
         base, key, model = ov["base"].rstrip("/"), ov["key"], (ov.get("model") or model)
-    if not base or not key:
+    proxy = _openflow_ai_proxy(tenant=str(project or ""))
+    use_proxy = bool(proxy) and (not base or not key or bool(os.environ.get("OPENFLOW_AI_PROXY_URL")))
+    if not use_proxy and (not base or not key):
         # Demo 模式回退：未配置 Key 但已导入 demo → 返回演示稿（零门槛看到完整闭环）
         prompt = messages[-1]["content"] if messages else ""
         if DEMO_FLAG.exists():
@@ -297,12 +308,17 @@ def llm_chat(messages, profile="default", max_tokens=4000, timeout=180, project=
     req = json.dumps({"model": model, "messages": messages,
                       "temperature": 0.7, "max_tokens": max_tokens}).encode()
     import urllib.request
-    r = urllib.request.Request(base + "/chat/completions", data=req,
-                               headers={"Content-Type": "application/json",
-                                        "Authorization": "Bearer " + key})
+    if use_proxy and proxy:
+        hdrs = {"Content-Type": "application/json", **proxy["headers"]}
+        r = urllib.request.Request(proxy["url"], data=req, headers=hdrs)
+    else:
+        r = urllib.request.Request(base + "/chat/completions", data=req,
+                                   headers={"Content-Type": "application/json",
+                                            "Authorization": "Bearer " + key})
     t0 = time.time()
     try:
-        with safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False) as resp:
+        opener = urllib.request.urlopen(r, timeout=timeout) if use_proxy else safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False)
+        with opener as resp:
             data = json.loads(resp.read())
     except Exception as e:
         code = getattr(e, "code", None)
@@ -365,17 +381,24 @@ def llm_chat_full(messages, profile="default", max_tokens=4000, timeout=180, pro
         ov = (read_json(PROJECTS_DIR / project / "meta.json", {}) or {}).get("llm") or {}
         if ov.get("key") and ov.get("base"):
             base, key, model = ov["base"].rstrip("/"), ov["key"], (ov.get("model") or model)
-    if not base or not key:
+    proxy = _openflow_ai_proxy(tenant=str(project or "")) if not engine else None
+    use_proxy = bool(proxy) and (not base or not key or bool(os.environ.get("OPENFLOW_AI_PROXY_URL")))
+    if not use_proxy and (not base or not key):
         raise RuntimeError("LLM 未配置（geo 探测需要真实引擎，不走 demo 回退）")
     budget_gate()
     req = json.dumps({"model": model, "messages": messages,
                       "temperature": temperature, "max_tokens": max_tokens}).encode()
     import urllib.request
-    r = urllib.request.Request(base + "/chat/completions", data=req,
-                               headers={"Content-Type": "application/json",
-                                        "Authorization": "Bearer " + key})
+    if use_proxy and proxy:
+        hdrs = {"Content-Type": "application/json", **proxy["headers"]}
+        r = urllib.request.Request(proxy["url"], data=req, headers=hdrs)
+    else:
+        r = urllib.request.Request(base + "/chat/completions", data=req,
+                                   headers={"Content-Type": "application/json",
+                                            "Authorization": "Bearer " + key})
     t0 = time.time()
-    with safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False) as resp:
+    opener = urllib.request.urlopen(r, timeout=timeout) if use_proxy else safe_http.safe_urlopen(r, timeout=timeout, allow_redirects=False)
+    with opener as resp:
         data = json.loads(resp.read())
     content = data["choices"][0]["message"]["content"]
     rec = {"ts": datetime.now().isoformat(timespec="seconds"), "profile": profile, "model": model,
@@ -11304,7 +11327,18 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def _openflow_actor(self):
+        try:
+            if str(CONSOLE_DIR) not in sys.path:
+                sys.path.insert(0, str(CONSOLE_DIR))
+            import openflow_sdk  # noqa: E402
+            return openflow_sdk.verify_forward_auth_from_env(self.headers)
+        except Exception:
+            return None
+
     def _authed(self):
+        if self._openflow_actor() is not None:
+            return True
         if not PASSWORD and not AUTH_FILE.exists():
             return False  # fail-closed：既无多用户也无单密码
         return bool(self._me()) or self._machine()
@@ -11355,9 +11389,15 @@ class Handler(BaseHTTPRequestHandler):
         return self._send(code, resp)
 
     def _me(self):
+        fa = self._openflow_actor()
+        if fa is not None:
+            return fa.email or fa.actor_id
         sess = SESSIONS.get(self._sid(), "")
         return sess.get("username", "") if isinstance(sess, dict) else str(sess)
     def _role(self):
+        fa = self._openflow_actor()
+        if fa is not None:
+            return "admin" if fa.is_admin else (fa.role or "operator")
         me = self._me()
         for x in read_json(AUTH_FILE, []):
             if x.get("username") == me:
